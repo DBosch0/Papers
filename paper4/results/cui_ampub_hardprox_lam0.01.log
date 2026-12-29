@@ -1,0 +1,25 @@
+# cui_ampub.py hard: alpha=1, positional branch m=0.247, lam=0.01, N=2e4 (seed 5), adaptive GAMP schedule, tau_0=17
+beta=inf t= 1 Qw=0.0197 corr(p^t,p^(t-1))=0.00000 risk=2.45999e-3
+beta=inf t= 2 Qw=0.0282 corr(p^t,p^(t-1))=0.84626 risk=2.31298e-3
+beta=inf t= 3 Qw=0.0288 corr(p^t,p^(t-1))=0.89532 risk=2.28168e-3
+beta=inf t= 4 Qw=0.0286 corr(p^t,p^(t-1))=0.89201 risk=2.28715e-3
+beta=inf t= 5 Qw=0.0286 corr(p^t,p^(t-1))=0.88350 risk=2.28672e-3
+beta=inf t= 6 Qw=0.0285 corr(p^t,p^(t-1))=0.88658 risk=2.28349e-3
+beta=inf t= 7 Qw=0.0282 corr(p^t,p^(t-1))=0.89381 risk=2.27774e-3
+beta=inf t= 8 Qw=0.0291 corr(p^t,p^(t-1))=0.89192 risk=2.28173e-3
+beta=inf t= 9 Qw=0.0282 corr(p^t,p^(t-1))=0.88669 risk=2.27948e-3
+beta=inf t=10 Qw=0.0286 corr(p^t,p^(t-1))=0.88331 risk=2.29316e-3
+beta=inf t=11 Qw=0.0285 corr(p^t,p^(t-1))=0.87475 risk=2.30256e-3
+beta=inf t=12 Qw=0.0285 corr(p^t,p^(t-1))=0.86344 risk=2.30659e-3
+beta=1000.0 t= 1 Qw=0.0191 corr(p^t,p^(t-1))=0.00000 risk=2.42219e-3
+beta=1000.0 t= 2 Qw=0.0242 corr(p^t,p^(t-1))=0.86861 risk=2.28349e-3
+beta=1000.0 t= 3 Qw=0.0242 corr(p^t,p^(t-1))=0.94430 risk=2.24904e-3
+beta=1000.0 t= 4 Qw=0.0240 corr(p^t,p^(t-1))=0.96487 risk=2.23740e-3
+beta=1000.0 t= 5 Qw=0.0240 corr(p^t,p^(t-1))=0.97587 risk=2.22619e-3
+beta=1000.0 t= 6 Qw=0.0239 corr(p^t,p^(t-1))=0.98364 risk=2.22339e-3
+beta=1000.0 t= 7 Qw=0.0239 corr(p^t,p^(t-1))=0.98806 risk=2.21923e-3
+beta=1000.0 t= 8 Qw=0.0241 corr(p^t,p^(t-1))=0.98947 risk=2.21699e-3
+beta=1000.0 t= 9 Qw=0.0238 corr(p^t,p^(t-1))=0.99044 risk=2.21659e-3
+beta=1000.0 t=10 Qw=0.0238 corr(p^t,p^(t-1))=0.99355 risk=2.21660e-3
+beta=1000.0 t=11 Qw=0.0239 corr(p^t,p^(t-1))=0.99452 risk=2.21605e-3
+beta=1000.0 t=12 Qw=0.0238 corr(p^t,p^(t-1))=0.99522 risk=2.21553e-3

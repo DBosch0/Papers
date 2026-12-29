@@ -1,0 +1,102 @@
+KAP=2.0 SRCSCALE=1 ONS=1 | eig Q_L: [0.0005 0.0045 0.0164 0.0321 0.0635 0.2082]  eig Q_R: [2.000e-04 3.300e-03 7.100e-03 4.000e-02 1.027e-01 9.395e-01]
+K=3 M=200000 | sign pattern: SL_v1v1 max=-0.007(<=0) SL_v2v2 min=0.030(>=0) SR_WW min=0.310(>=0) SR_rr max=-0.268(<=0)
+   Stein identities: |SL + chiR0/2| = 4.3e-11  |SR + a chiL0/2| = 5.6e-11  (|SL|=0.42 |SR|=0.36)
+p=20 seed=1000 damped residual=5.452e-12 independent=5.451e-12 sigma_min(L,R)=0.063028,0.032355
+p=20 seed=1000 accepted diff=0.09753326671 distance=0.152674 min_abs_eig=0.728972
+p=20 seed=1001 damped residual=1.093e-13 independent=1.099e-13 sigma_min(L,R)=0.052554,0.024446
+p=20 seed=1001 accepted diff=0.0877797364 distance=0.209421 min_abs_eig=0.703094
+p=20 seed=1002 damped residual=0.03287 independent=inf sigma_min(L,R)=nan,nan
+p=20 seed=1002 radius=0.001 residual=9.32e-12 sigma_min(L,R)=0.00093385,0.04671
+p=20 seed=1002 radius=0.0001 residual=6.32e-11 sigma_min(L,R)=9.351e-05,0.046714
+p=20 seed=1002 radius=1e-05 residual=7.04e-10 sigma_min(L,R)=9.3522e-06,0.046715
+p=20 seed=1002 continuation residual=0.0002576 independent=inf sigma_min(L,R)=nan,nan
+p=20 seed=1002 excluded: no verified full-rank stationary point
+p=20 seed=1003 damped residual=0.02545 independent=inf sigma_min(L,R)=nan,nan
+p=20 seed=1003 radius=0.001 residual=5.64e-12 sigma_min(L,R)=0.0019135,0.02252
+p=20 seed=1003 radius=0.0001 residual=2.46e-11 sigma_min(L,R)=0.00020059,0.022488
+p=20 seed=1003 radius=1e-05 residual=6.19e-11 sigma_min(L,R)=2.0162e-05,0.022488
+p=20 seed=1003 continuation residual=0.008182 independent=0.01576 sigma_min(L,R)=6.705e-08,0.022488
+p=20 seed=1003 excluded: no verified full-rank stationary point
+p=20 seed=1004 damped residual=9.351e-14 independent=9.343e-14 sigma_min(L,R)=0.11273,0.044189
+p=20 seed=1004 accepted diff=0.0882266142 distance=0.218951 min_abs_eig=0.682517
+p=20 seed=1005 damped residual=0.1847 independent=0.1847 sigma_min(L,R)=2.3905e-06,0.074342
+p=20 seed=1005 radius=0.001 residual=2.08e-11 sigma_min(L,R)=0.00036373,0.077359
+p=20 seed=1005 radius=0.0001 residual=1.86e-11 sigma_min(L,R)=3.6478e-05,0.077361
+p=20 seed=1005 radius=1e-05 residual=6.05e-09 sigma_min(L,R)=3.6489e-06,0.077361
+p=20 seed=1005 continuation residual=0.1895 independent=0.1895 sigma_min(L,R)=3.6489e-06,0.077361
+p=20 seed=1005 excluded: no verified full-rank stationary point
+p=20 seed=1006 damped residual=0.03395 independent=0.03454 sigma_min(L,R)=1.1273e-07,0.011891
+p=20 seed=1006 radius=0.001 residual=7.09e-12 sigma_min(L,R)=0.0043349,0.010826
+p=20 seed=1006 radius=0.0001 residual=2.77e-11 sigma_min(L,R)=0.00097199,0.010587
+p=20 seed=1006 radius=1e-05 residual=5.27e-12 sigma_min(L,R)=0.00024289,0.010586
+p=20 seed=1006 continuation residual=6.066e-11 independent=7.969e-10 sigma_min(L,R)=0.00010273,0.010586
+p=20 seed=1006 accepted diff=0.07249602456 distance=0.200246 min_abs_eig=0.783726
+p=20 seed=1007 damped residual=0.1465 independent=0.1479 sigma_min(L,R)=1.5934e-07,0.040925
+p=20 seed=1007 radius=0.001 residual=2.2e-11 sigma_min(L,R)=0.00062649,0.041315
+p=20 seed=1007 radius=0.0001 residual=1.12e-11 sigma_min(L,R)=6.2857e-05,0.041315
+p=20 seed=1007 radius=1e-05 residual=2.72e-09 sigma_min(L,R)=6.2878e-06,0.041315
+p=20 seed=1007 continuation residual=0.001137 independent=inf sigma_min(L,R)=nan,nan
+p=20 seed=1007 excluded: no verified full-rank stationary point
+p=20 seed=1008 damped residual=3.311e-14 independent=2.762e-14 sigma_min(L,R)=0.02593,0.035164
+p=20 seed=1008 accepted diff=0.07939030666 distance=0.210222 min_abs_eig=0.80196
+p=20 seed=1009 damped residual=1.303e-12 independent=5.165e-13 sigma_min(L,R)=0.12057,0.011735
+p=20 seed=1009 accepted diff=0.09782900342 distance=0.15491 min_abs_eig=0.646806
+p=20 seed=1010 damped residual=9.476e-14 independent=9.52e-14 sigma_min(L,R)=0.11541,0.050056
+p=20 seed=1010 accepted diff=0.1043275381 distance=0.224205 min_abs_eig=0.754849
+p=20 seed=1011 damped residual=0.34 independent=0.3413 sigma_min(L,R)=0.13414,2.3383e-07
+p=20 seed=1011 radius=0.001 residual=6.49e-12 sigma_min(L,R)=0.14784,0.0011627
+p=20 seed=1011 radius=0.0001 residual=2.5e-10 sigma_min(L,R)=0.14792,0.00011678
+p=20 seed=1011 radius=1e-05 residual=1.68e-08 sigma_min(L,R)=0.14792,1.1683e-05
+p=20 seed=1011 continuation residual=0.1029 independent=0.103 sigma_min(L,R)=0.14792,5.0006e-06
+p=20 seed=1011 excluded: no verified full-rank stationary point
+p= 20 (7/12 seeds): (V_aux - V_frozen(0))/n = 0.08965 +- 0.00422  [predicted c* = 0.09566] | (V_aux - V_original)/n = -0.00697 +- 0.01556 | |x_aux - x_frozen|/|x_frozen| = 0.196 | min|eig H_aux| = 0.647 | res 8e-10
+p=40 seed=1000 damped residual=8.432e-12 independent=8.432e-12 sigma_min(L,R)=0.1412,0.041868
+p=40 seed=1000 accepted diff=0.1015589357 distance=0.145947 min_abs_eig=0.929087
+p=40 seed=1001 damped residual=3.886e-14 independent=2.943e-14 sigma_min(L,R)=0.17203,0.047911
+p=40 seed=1001 accepted diff=0.09420639371 distance=0.158095 min_abs_eig=0.748121
+p=40 seed=1002 damped residual=4.128e-13 independent=4.134e-13 sigma_min(L,R)=0.10812,0.044664
+p=40 seed=1002 accepted diff=0.08982979415 distance=0.144018 min_abs_eig=0.741986
+p=40 seed=1003 damped residual=9.853e-15 independent=1.099e-14 sigma_min(L,R)=0.16679,0.049816
+p=40 seed=1003 accepted diff=0.09603591585 distance=0.117231 min_abs_eig=0.784293
+p=40 seed=1004 damped residual=5.038e-14 independent=9.77e-15 sigma_min(L,R)=0.13374,0.037053
+p=40 seed=1004 accepted diff=0.09509374587 distance=0.141347 min_abs_eig=0.813567
+p=40 seed=1005 damped residual=3.325e-13 independent=3.306e-13 sigma_min(L,R)=0.13941,0.058169
+p=40 seed=1005 accepted diff=0.09436269509 distance=0.133102 min_abs_eig=0.754892
+p=40 seed=1006 damped residual=2.973e-14 independent=2.084e-14 sigma_min(L,R)=0.15124,0.075513
+p=40 seed=1006 accepted diff=0.09641197031 distance=0.140021 min_abs_eig=0.701301
+p=40 seed=1007 damped residual=7.112e-15 independent=3.331e-15 sigma_min(L,R)=0.16411,0.077344
+p=40 seed=1007 accepted diff=0.08777065663 distance=0.154335 min_abs_eig=0.864179
+p=40 seed=1008 damped residual=3.553e-15 independent=7.702e-15 sigma_min(L,R)=0.12673,0.071652
+p=40 seed=1008 accepted diff=0.08947923731 distance=0.2104 min_abs_eig=0.683837
+p=40 seed=1009 damped residual=1.232e-14 independent=4.219e-15 sigma_min(L,R)=0.16638,0.0995
+p=40 seed=1009 accepted diff=0.09570513791 distance=0.152904 min_abs_eig=0.79352
+p=40 seed=1010 damped residual=1.076e-14 independent=9.284e-15 sigma_min(L,R)=0.17472,0.082277
+p=40 seed=1010 accepted diff=0.09761266806 distance=0.104744 min_abs_eig=0.822885
+p=40 seed=1011 damped residual=3.553e-15 independent=3.442e-15 sigma_min(L,R)=0.17082,0.093075
+p=40 seed=1011 accepted diff=0.09203357415 distance=0.160078 min_abs_eig=0.697113
+p= 40 (12/12 seeds): (V_aux - V_frozen(0))/n = 0.09418 +- 0.00112  [predicted c* = 0.09566] | (V_aux - V_original)/n = -0.02374 +- 0.01142 | |x_aux - x_frozen|/|x_frozen| = 0.147 | min|eig H_aux| = 0.684 | res 8.4e-12
+p=80 seed=1000 damped residual=6.328e-15 independent=3.719e-15 sigma_min(L,R)=0.26102,0.1045
+p=80 seed=1000 accepted diff=0.09168726835 distance=0.102246 min_abs_eig=0.837081
+p=80 seed=1001 damped residual=4.387e-14 independent=4.434e-14 sigma_min(L,R)=0.18286,0.10403
+p=80 seed=1001 accepted diff=0.09608145332 distance=0.0854386 min_abs_eig=0.780845
+p=80 seed=1002 damped residual=7.772e-15 independent=3.553e-15 sigma_min(L,R)=0.13369,0.13824
+p=80 seed=1002 accepted diff=0.08847242954 distance=0.116074 min_abs_eig=0.83344
+p=80 seed=1003 damped residual=5.773e-15 independent=5.426e-15 sigma_min(L,R)=0.30831,0.1524
+p=80 seed=1003 accepted diff=0.09475380619 distance=0.0965499 min_abs_eig=0.765548
+p=80 seed=1004 damped residual=4.874e-14 independent=4e-14 sigma_min(L,R)=0.29218,0.072677
+p=80 seed=1004 accepted diff=0.09456207966 distance=0.0886244 min_abs_eig=0.8357
+p=80 seed=1005 damped residual=1.73e-12 independent=1.73e-12 sigma_min(L,R)=0.19804,0.10841
+p=80 seed=1005 accepted diff=0.09294231414 distance=0.11423 min_abs_eig=0.800804
+p=80 seed=1006 damped residual=5.329e-15 independent=4.441e-15 sigma_min(L,R)=0.27089,0.12632
+p=80 seed=1006 accepted diff=0.09543508143 distance=0.0714597 min_abs_eig=0.748042
+p=80 seed=1007 damped residual=8.937e-15 independent=2.415e-15 sigma_min(L,R)=0.24994,0.10561
+p=80 seed=1007 accepted diff=0.0922498158 distance=0.128375 min_abs_eig=0.883523
+p=80 seed=1008 damped residual=7.383e-14 independent=5.934e-14 sigma_min(L,R)=0.17718,0.061118
+p=80 seed=1008 accepted diff=0.09115079499 distance=0.0937049 min_abs_eig=0.79289
+p=80 seed=1009 damped residual=3.858e-15 independent=2.887e-15 sigma_min(L,R)=0.23984,0.11176
+p=80 seed=1009 accepted diff=0.08957863351 distance=0.12506 min_abs_eig=0.891149
+p=80 seed=1010 damped residual=3.188e-12 independent=3.187e-12 sigma_min(L,R)=0.20238,0.084185
+p=80 seed=1010 accepted diff=0.0900273843 distance=0.13783 min_abs_eig=0.792858
+p=80 seed=1011 damped residual=8.16e-15 independent=4.33e-15 sigma_min(L,R)=0.19516,0.10221
+p=80 seed=1011 accepted diff=0.09578737009 distance=0.1075 min_abs_eig=0.751124
+p= 80 (12/12 seeds): (V_aux - V_frozen(0))/n = 0.09273 +- 0.00075  [predicted c* = 0.09566] | (V_aux - V_original)/n = +0.00233 +- 0.00873 | |x_aux - x_frozen|/|x_frozen| = 0.106 | min|eig H_aux| = 0.748 | res 3.2e-12

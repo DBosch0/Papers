@@ -1,0 +1,14 @@
+(1) interpolation identity, r=1, n=m=1, t=1/2
+    s=+1: finite difference -0.03458495, identity -0.03458495
+    s=-1: finite difference -0.03379863, identity -0.03379863
+(2) hypercube, alpha=1
+    grid 2x3000: first-moment lower bound 0.3191057, plain second-moment upper bound 0.3277234, binding overlap 0.9496
+    grid 2x6000: first-moment lower bound 0.3191057, plain second-moment upper bound 0.3277234, binding overlap 0.9496
+(3) functional of arXiv 2312.00071, negative Hopfield form, alpha=1
+    r=3 (p2,q2,c2,c3,gamma): table point 0.327176, |grad|_max 1.4e-03; stationary point 0.3271765 (N=110 nodes: 0.3271765), |grad|_max 9.7e-12
+        at [ 0.5722  0.0599  2.2265 10.5376  0.1748]
+    r=4 (p2,p3,q2,q3,c2,c3,c4,gamma): table point 0.327877, |grad|_max 6.6e-03; stationary point 0.3278770 (N=110 nodes: 0.3278770), |grad|_max 1.5e-11
+        at [ 0.6834  0.3637  0.128   0.0107  2.1307  5.0754 28.0119  0.1766]
+    r=3, embedded r=2 solution c2=c3: table point 0.320163, |grad|_max 1.9e-04; stationary point 0.3201633 (N=110 nodes: 0.3201633), |grad|_max 9.1e-12
+        at [0.3048 0.03   2.6915 2.6915 0.1654]
+    r=4 value minus plain upper bound: +1.54e-04;  r=3 value minus plain upper bound: -5.47e-04

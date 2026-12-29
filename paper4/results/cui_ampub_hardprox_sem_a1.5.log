@@ -1,0 +1,51 @@
+# cui_ampub.py hard: alpha=1.5, th'=0.554, m=0.0, lam=0.01, N=2e4 (seed 5), adaptive GAMP schedule, tau_0=17, T=25
+beta=inf t= 1 Qw=0.0187 corr(p^t,p^(t-1))=0.0000000 tau=17.0000 risk=2.21140e-3
+beta=inf t= 2 Qw=0.0197 corr(p^t,p^(t-1))=0.8954939 tau=15.9241 risk=2.07686e-3
+beta=inf t= 3 Qw=0.0200 corr(p^t,p^(t-1))=0.9749644 tau=15.7373 risk=2.05028e-3
+beta=inf t= 4 Qw=0.0200 corr(p^t,p^(t-1))=0.9936115 tau=15.7983 risk=2.04325e-3
+beta=inf t= 5 Qw=0.0200 corr(p^t,p^(t-1))=0.9983908 tau=15.8043 risk=2.04140e-3
+beta=inf t= 6 Qw=0.0200 corr(p^t,p^(t-1))=0.9995895 tau=15.8080 risk=2.04090e-3
+beta=inf t= 7 Qw=0.0200 corr(p^t,p^(t-1))=0.9998987 tau=15.8068 risk=2.04063e-3
+beta=inf t= 8 Qw=0.0200 corr(p^t,p^(t-1))=0.9999748 tau=15.8124 risk=2.04075e-3
+beta=inf t= 9 Qw=0.0200 corr(p^t,p^(t-1))=0.9999935 tau=15.8143 risk=2.04069e-3
+beta=inf t=10 Qw=0.0200 corr(p^t,p^(t-1))=0.9999983 tau=15.8116 risk=2.04070e-3
+beta=inf t=11 Qw=0.0200 corr(p^t,p^(t-1))=0.9999996 tau=15.8130 risk=2.04070e-3
+beta=inf t=12 Qw=0.0200 corr(p^t,p^(t-1))=0.9999999 tau=15.8130 risk=2.04070e-3
+beta=inf t=13 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8130 risk=2.04070e-3
+beta=inf t=14 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=15 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=16 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=17 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=18 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=19 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=20 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=21 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=22 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=23 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=24 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=inf t=25 Qw=0.0200 corr(p^t,p^(t-1))=1.0000000 tau=15.8129 risk=2.04070e-3
+beta=1000.0 t= 1 Qw=0.0142 corr(p^t,p^(t-1))=0.0000000 tau=17.0000 risk=2.15539e-3
+beta=1000.0 t= 2 Qw=0.0157 corr(p^t,p^(t-1))=0.9241938 tau=15.4384 risk=2.07014e-3
+beta=1000.0 t= 3 Qw=0.0159 corr(p^t,p^(t-1))=0.9867610 tau=15.2934 risk=2.05640e-3
+beta=1000.0 t= 4 Qw=0.0159 corr(p^t,p^(t-1))=0.9975320 tau=15.3470 risk=2.05414e-3
+beta=1000.0 t= 5 Qw=0.0159 corr(p^t,p^(t-1))=0.9995491 tau=15.3483 risk=2.05353e-3
+beta=1000.0 t= 6 Qw=0.0159 corr(p^t,p^(t-1))=0.9999160 tau=15.3487 risk=2.05343e-3
+beta=1000.0 t= 7 Qw=0.0159 corr(p^t,p^(t-1))=0.9999847 tau=15.3481 risk=2.05334e-3
+beta=1000.0 t= 8 Qw=0.0159 corr(p^t,p^(t-1))=0.9999972 tau=15.3501 risk=2.05338e-3
+beta=1000.0 t= 9 Qw=0.0159 corr(p^t,p^(t-1))=0.9999995 tau=15.3512 risk=2.05338e-3
+beta=1000.0 t=10 Qw=0.0159 corr(p^t,p^(t-1))=0.9999999 tau=15.3503 risk=2.05338e-3
+beta=1000.0 t=11 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=12 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=13 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=14 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=15 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=16 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=17 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=18 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=19 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=20 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=21 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=22 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=23 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=24 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3
+beta=1000.0 t=25 Qw=0.0159 corr(p^t,p^(t-1))=1.0000000 tau=15.3506 risk=2.05338e-3

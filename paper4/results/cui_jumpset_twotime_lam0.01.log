@@ -1,0 +1,65 @@
+# cui_jumpset.py twotime: lam=0.01 sig=0.5 om=0.3; stationary two-time map F(D) of the unsmoothed SE at its fixed point (Qw, tau) (results/cui_ampub_hardprox_*_a*.log); fresh samples, 4e5 (pos) / 4e5 (sem) per D; jump part = pairs with |h_hat(w')-h_hat(w)| > 0.2; D* = fixed point of D -> F(D) by log-log interpolation
+pos alpha=0.50 (th'=0.0, m=0.22, Qw=0.0189, tau=20.6667) | SE log corr: see cui_ampub_hardprox_pos_a0.5.log
+   D=1e-06 | F(D)=4.313e-05 (9.3e-06) | F/D=  43.131 | jump part 4.294e-05 (30 pairs) | smooth part / D = 0.195
+   D=1e-05 | F(D)=1.294e-04 (1.6e-05) | F/D=  12.945 | jump part 1.274e-04 (110 pairs) | smooth part / D = 0.203
+   D=1e-04 | F(D)=4.755e-04 (2.9e-05) | F/D=   4.755 | jump part 4.572e-04 (423 pairs) | smooth part / D = 0.183
+   D=1e-03 | F(D)=1.464e-03 (4.9e-05) | F/D=   1.464 | jump part 1.315e-03 (1521 pairs) | smooth part / D = 0.149
+   D=3e-03 | F(D)=2.766e-03 (6.3e-05) | F/D=   0.922 | jump part 2.365e-03 (4416 pairs) | smooth part / D = 0.134
+   D=1e-02 | F(D)=5.479e-03 (8.2e-05) | F/D=   0.548 | jump part 4.358e-03 (30190 pairs) | smooth part / D = 0.112
+   => fixed point D* ~ 2.47e-03, implied corr(P^t, P^(t-1)) ~ 0.9346
+pos alpha=0.75 (th'=0.0, m=0.239, Qw=0.0244, tau=18.389) | SE log corr: see cui_ampub_hardprox_pos_a0.75.log
+   D=1e-06 | F(D)=5.010e-05 (1.2e-05) | F/D=  50.096 | jump part 4.980e-05 (27 pairs) | smooth part / D = 0.295
+   D=1e-05 | F(D)=1.665e-04 (2.2e-05) | F/D=  16.652 | jump part 1.632e-04 (91 pairs) | smooth part / D = 0.328
+   D=1e-04 | F(D)=5.333e-04 (3.7e-05) | F/D=   5.333 | jump part 5.073e-04 (303 pairs) | smooth part / D = 0.260
+   D=1e-03 | F(D)=1.689e-03 (6.2e-05) | F/D=   1.689 | jump part 1.477e-03 (1228 pairs) | smooth part / D = 0.213
+   D=3e-03 | F(D)=3.374e-03 (8.3e-05) | F/D=   1.125 | jump part 2.803e-03 (3878 pairs) | smooth part / D = 0.190
+   D=1e-02 | F(D)=6.727e-03 (1.1e-04) | F/D=   0.673 | jump part 5.129e-03 (30019 pairs) | smooth part / D = 0.160
+   => fixed point D* ~ 3.95e-03, implied corr(P^t, P^(t-1)) ~ 0.9191
+pos alpha=1.25 (th'=0.0, m=0.25, Qw=0.0324, tau=15.1015) | SE log corr: see cui_ampub_hardprox_pos_a1.25.log
+   D=1e-06 | F(D)=2.656e-05 (7.5e-06) | F/D=  26.560 | jump part 2.598e-05 (17 pairs) | smooth part / D = 0.584
+   D=1e-05 | F(D)=2.047e-04 (2.9e-05) | F/D=  20.470 | jump part 2.004e-04 (81 pairs) | smooth part / D = 0.428
+   D=1e-04 | F(D)=5.957e-04 (5.0e-05) | F/D=   5.957 | jump part 5.586e-04 (222 pairs) | smooth part / D = 0.370
+   D=1e-03 | F(D)=2.029e-03 (8.3e-05) | F/D=   2.029 | jump part 1.719e-03 (993 pairs) | smooth part / D = 0.310
+   D=3e-03 | F(D)=4.003e-03 (1.1e-04) | F/D=   1.334 | jump part 3.183e-03 (3364 pairs) | smooth part / D = 0.273
+   D=1e-02 | F(D)=8.304e-03 (1.4e-04) | F/D=   0.830 | jump part 6.082e-03 (32467 pairs) | smooth part / D = 0.222
+   => fixed point D* ~ 6.24e-03, implied corr(P^t, P^(t-1)) ~ 0.9037
+sem alpha=1.25 (th'=0.485, m=0.0, Qw=0.0247, tau=18.1181) | SE log corr: see cui_ampub_hardprox_sem_a1.25.log
+   D=1e-06 | F(D)=1.733e-06 (1.4e-06) | F/D=   1.733 | jump part 1.406e-06 (1 pairs) | smooth part / D = 0.327
+   D=1e-05 | F(D)=1.016e-05 (3.4e-06) | F/D=   1.016 | jump part 6.964e-06 (6 pairs) | smooth part / D = 0.319
+   D=1e-04 | F(D)=6.151e-05 (7.2e-06) | F/D=   0.615 | jump part 3.079e-05 (35 pairs) | smooth part / D = 0.307
+   D=1e-03 | F(D)=3.853e-04 (1.2e-05) | F/D=   0.385 | jump part 1.149e-04 (244 pairs) | smooth part / D = 0.270
+   D=3e-03 | F(D)=1.071e-03 (2.0e-05) | F/D=   0.357 | jump part 3.484e-04 (2744 pairs) | smooth part / D = 0.241
+   D=1e-02 | F(D)=2.990e-03 (2.8e-05) | F/D=   0.299 | jump part 1.125e-03 (44145 pairs) | smooth part / D = 0.186
+   => fixed point D* ~ 1.07e-05, implied corr(P^t, P^(t-1)) ~ 0.9998
+sem alpha=1.50 (th'=0.554, m=0.0, Qw=0.02, tau=15.8129) | SE log corr: see cui_ampub_hardprox_sem_a1.5.log
+   D=1e-06 | F(D)=2.610e-07 (2.6e-09) | F/D=   0.261 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.261
+   D=1e-05 | F(D)=3.296e-06 (7.1e-07) | F/D=   0.330 | jump part 7.104e-07 (1 pairs) | smooth part / D = 0.259
+   D=1e-04 | F(D)=2.780e-05 (1.5e-06) | F/D=   0.278 | jump part 1.817e-06 (2 pairs) | smooth part / D = 0.260
+   D=1e-03 | F(D)=2.637e-04 (4.1e-06) | F/D=   0.264 | jump part 1.374e-05 (44 pairs) | smooth part / D = 0.250
+   D=3e-03 | F(D)=7.660e-04 (4.8e-06) | F/D=   0.255 | jump part 5.302e-05 (1306 pairs) | smooth part / D = 0.238
+   D=1e-02 | F(D)=2.395e-03 (1.1e-05) | F/D=   0.240 | jump part 4.351e-04 (40491 pairs) | smooth part / D = 0.196
+   => F(D) < D down to the smallest D: no fixed point D* >= 1e-6 detected
+sem alpha=2.00 (th'=0.647, m=0.0, Qw=0.0135, tau=12.489) | SE log corr: see cui_ampub_hardprox_sem_a2.0.log
+   D=1e-06 | F(D)=2.394e-07 (8.3e-10) | F/D=   0.239 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.239
+   D=1e-05 | F(D)=2.405e-06 (8.4e-09) | F/D=   0.241 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.241
+   D=1e-04 | F(D)=2.412e-05 (8.3e-08) | F/D=   0.241 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.241
+   D=1e-03 | F(D)=2.387e-04 (8.3e-07) | F/D=   0.239 | jump part 5.907e-08 (2 pairs) | smooth part / D = 0.239
+   D=3e-03 | F(D)=7.125e-04 (2.5e-06) | F/D=   0.238 | jump part 3.756e-06 (531 pairs) | smooth part / D = 0.236
+   D=1e-02 | F(D)=2.292e-03 (8.1e-06) | F/D=   0.229 | jump part 2.340e-04 (37371 pairs) | smooth part / D = 0.206
+   => F(D) < D down to the smallest D: no fixed point D* >= 1e-6 detected
+sem alpha=3.00 (th'=0.747, m=0.0, Qw=0.0066, tau=8.472) | SE log corr: see cui_ampub_hardprox_sem_a3.0.log
+   D=1e-06 | F(D)=2.304e-07 (8.6e-10) | F/D=   0.230 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.230
+   D=1e-05 | F(D)=2.315e-06 (8.7e-09) | F/D=   0.231 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.231
+   D=1e-04 | F(D)=2.323e-05 (8.7e-08) | F/D=   0.232 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.232
+   D=1e-03 | F(D)=2.301e-04 (8.6e-07) | F/D=   0.230 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.230
+   D=3e-03 | F(D)=6.879e-04 (2.6e-06) | F/D=   0.229 | jump part 6.709e-07 (324 pairs) | smooth part / D = 0.229
+   D=1e-02 | F(D)=2.236e-03 (8.5e-06) | F/D=   0.224 | jump part 2.344e-04 (37001 pairs) | smooth part / D = 0.200
+   => F(D) < D down to the smallest D: no fixed point D* >= 1e-6 detected
+sem alpha=4.00 (th'=0.797, m=0.0, Qw=0.0036, tau=6.2333) | SE log corr: see cui_ampub_hardprox_sem_a4.0.log
+   D=1e-06 | F(D)=2.127e-07 (8.2e-10) | F/D=   0.213 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.213
+   D=1e-05 | F(D)=2.137e-06 (8.3e-09) | F/D=   0.214 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.214
+   D=1e-04 | F(D)=2.145e-05 (8.3e-08) | F/D=   0.214 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.214
+   D=1e-03 | F(D)=2.125e-04 (8.3e-07) | F/D=   0.212 | jump part 0.000e+00 (0 pairs) | smooth part / D = 0.212
+   D=3e-03 | F(D)=6.353e-04 (2.5e-06) | F/D=   0.212 | jump part 5.251e-07 (302 pairs) | smooth part / D = 0.212
+   D=1e-02 | F(D)=2.069e-03 (8.1e-06) | F/D=   0.207 | jump part 2.753e-04 (38594 pairs) | smooth part / D = 0.179
+   => F(D) < D down to the smallest D: no fixed point D* >= 1e-6 detected

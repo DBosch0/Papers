@@ -1,0 +1,9 @@
+# perceptron one-level value (fig:perc), collected by code/rem_figdata.py from results/rem_percrs.log. Negative residuals down to -0.000001 are clamped to zero. Do not edit by hand.
+alpha S B0 fm lift
+0.8 0.000000 0.5379 0.000000 nan
+0.9 0.007173 0.5745 0.000000 nan
+1.0 0.024619 0.5886 0.000000 nan
+1.25 0.072608 0.6172 0.029590 0.029708
+1.5 0.115739 0.6391 0.066415 0.068732
+2.0 0.183644 0.6698 0.130253 0.144701
+3.0 0.271806 0.7047 0.218866 0.246968

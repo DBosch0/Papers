@@ -1,0 +1,12 @@
+limit solved in 160s, dif=6.7e-11 it=94
+KAP=2.0 SRCSCALE=1 ONS=1 | eig Q_L: [0.0005 0.0045 0.0164 0.0321 0.0635 0.2082]  eig Q_R: [2.000e-04 3.300e-03 7.100e-03 4.000e-02 1.027e-01 9.395e-01]
+K=3 M=200000 | sign pattern: SL_v1v1 max=-0.007(<=0) SL_v2v2 min=0.030(>=0) SR_WW min=0.310(>=0) SR_rr max=-0.268(<=0)
+   Stein identities: |SL + chiR0/2| = 4.3e-11  |SR + a chiL0/2| = 5.6e-11  (|SL|=0.42 |SR|=0.36)
+p=20 seed=1002 excluded, Newton residual 0.737
+p=20 seed=1003 excluded, Newton residual 0.179
+p=20 seed=1005 excluded, Newton residual 0.614
+p=20 seed=1006 excluded, Newton residual 0.372
+p=20 seed=1007 excluded, Newton residual 0.673
+p=20 seed=1008 excluded, Newton residual 0.358
+p=20 seed=1011 excluded, Newton residual 0.963
+p= 20 (5 seeds): (V_aux - V_frozen(0))/n = 0.09514 +- 0.00316  [predicted c* = 0.09566] | (V_aux - V_original)/n = -0.02051 +- 0.01784 | |x_aux - x_frozen|/|x_frozen| = 0.192 | min|eig H_aux| = 0.647 | res 4e-13

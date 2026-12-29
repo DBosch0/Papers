@@ -1,0 +1,45 @@
+# cui_regions.py lam=0.01 N=100000 (seed 13), 10 batches; regions R_sem={|th'|<=0.16}, R_pos={|th'|>=0.16}, R_m={|m|<=0.06}; U_lin from ../results/cui_linub_lam0.01.log
+# fine: inf over the fine N=1e5 point set within the region (min over Qw by spline), with its s.e. and location;
+# rest: min of the N=4000 full grid over region points outside the fine set, shifted down by the largest offset
+#       (grid - fine) on common points with e within 0.5e-3 of the fine minimum; region inf = min(fine, rest).
+# margin = region inf - U_lin, in units of the combined s.e.; flags: Qw at grid edge / Lam at grid edge (counts).
+alpha= 0.50 | U_lin 0.002377 (7.6e-06) | grid-fine offset on 19 common points: max +0.100e-3, min +0.018e-3
+   R_sem: fine 0.002289 (4.9e-06) at (th'=0.00, m=0.21, Qw=0.0209) | rest 0.002976 | inf 0.002289 | margin -0.088e-3 = -9.7 s.e. | flags Qw 0 Lam 5
+   R_pos: fine 0.002511 (5.3e-06) at (th'=0.16, m=0.18, Qw=0.0222) | rest 0.002679 | inf 0.002511 | margin +0.134e-3 = +14.4 s.e. | flags Qw 0 Lam 5
+   R_m  : fine 0.002529 (5.8e-06) at (th'=0.00, m=0.06, Qw=0.0330) | rest 0.003929 | inf 0.002529 | margin +0.152e-3 = +15.9 s.e. | flags Qw 0 Lam 4
+alpha= 0.75 | U_lin 0.002298 (7.8e-06) | grid-fine offset on 24 common points: max +0.104e-3, min +0.015e-3
+   R_sem: fine 0.002205 (4.7e-06) at (th'=0.00, m=0.24, Qw=0.0263) | rest 0.002677 | inf 0.002205 | margin -0.093e-3 = -10.2 s.e. | flags Qw 0 Lam 4
+   R_pos: fine 0.002349 (6.0e-06) at (th'=0.16, m=0.21, Qw=0.0298) | rest 0.002442 | inf 0.002349 | margin +0.051e-3 = +5.2 s.e. | flags Qw 0 Lam 4
+   R_m  : fine 0.002423 (5.6e-06) at (th'=0.08, m=0.06, Qw=0.0465) | rest 0.002916 | inf 0.002423 | margin +0.125e-3 = +13.0 s.e. | flags Qw 0 Lam 3
+alpha= 1.00 | U_lin 0.002287 (8.1e-06) | grid-fine offset on 26 common points: max +0.108e-3, min +0.011e-3
+   R_sem: fine 0.002186 (5.6e-06) at (th'=0.00, m=0.24, Qw=0.0287) | rest 0.002584 | inf 0.002186 | margin -0.101e-3 = -10.2 s.e. | flags Qw 0 Lam 3
+   R_pos: fine 0.002290 (5.9e-06) at (th'=0.16, m=0.21, Qw=0.0395) | rest 0.002326 | inf 0.002290 | margin +0.003e-3 = +0.3 s.e. | flags Qw 0 Lam 3
+   R_m  : fine 0.002326 (5.3e-06) at (th'=0.32, m=0.00, Qw=0.0431) | rest 0.002423 | inf 0.002326 | margin +0.039e-3 = +4.0 s.e. | flags Qw 0 Lam 3
+alpha= 1.25 | U_lin 0.002271 (2.9e-06) | grid-fine offset on 26 common points: max +0.104e-3, min +0.005e-3
+   R_sem: fine 0.002193 (5.3e-06) at (th'=0.00, m=0.24, Qw=0.0335) | rest 0.002572 | inf 0.002193 | margin -0.078e-3 = -12.9 s.e. | flags Qw 0 Lam 2
+   R_pos: fine 0.002183 (3.7e-06) at (th'=0.48, m=0.00, Qw=0.0249) | rest 0.002144 | inf 0.002144 | margin -0.127e-3 = -27.2 s.e. | flags Qw 0 Lam 4
+   R_m  : fine 0.002183 (3.7e-06) at (th'=0.48, m=0.00, Qw=0.0249) | rest 0.002144 | inf 0.002144 | margin -0.127e-3 = -27.2 s.e. | flags Qw 0 Lam 4
+alpha= 1.50 | U_lin 0.002111 (2.3e-06) | grid-fine offset on 26 common points: max +0.106e-3, min +0.014e-3
+   R_sem: fine 0.002218 (5.8e-06) at (th'=0.00, m=0.24, Qw=0.0378) | rest 0.002584 | inf 0.002218 | margin +0.107e-3 = +17.1 s.e. | flags Qw 0 Lam 2
+   R_pos: fine 0.002061 (4.0e-06) at (th'=0.48, m=0.00, Qw=0.0276) | rest 0.001962 | inf 0.001962 | margin -0.149e-3 = -32.4 s.e. | flags Qw 0 Lam 3
+   R_m  : fine 0.002061 (4.0e-06) at (th'=0.48, m=0.00, Qw=0.0276) | rest 0.001962 | inf 0.001962 | margin -0.149e-3 = -32.4 s.e. | flags Qw 0 Lam 3
+alpha= 1.75 | U_lin 0.001969 (1.8e-06) | grid-fine offset on 26 common points: max +0.111e-3, min +0.016e-3
+   R_sem: fine 0.002247 (6.2e-06) at (th'=0.00, m=0.24, Qw=0.0400) | rest 0.002606 | inf 0.002247 | margin +0.278e-3 = +43.3 s.e. | flags Qw 0 Lam 1
+   R_pos: fine 0.001977 (4.0e-06) at (th'=0.48, m=0.00, Qw=0.0309) | rest 0.001831 | inf 0.001831 | margin -0.138e-3 = -31.5 s.e. | flags Qw 0 Lam 2
+   R_m  : fine 0.001977 (4.0e-06) at (th'=0.48, m=0.00, Qw=0.0309) | rest 0.001831 | inf 0.001831 | margin -0.138e-3 = -31.5 s.e. | flags Qw 0 Lam 2
+alpha= 2.00 | U_lin 0.001844 (1.4e-06) | grid-fine offset on 25 common points: max +0.115e-3, min +0.014e-3
+   R_sem: fine 0.002278 (6.3e-06) at (th'=0.00, m=0.27, Qw=0.0312) | rest 0.002634 | inf 0.002278 | margin +0.434e-3 = +67.3 s.e. | flags Qw 0 Lam 0
+   R_pos: fine 0.001923 (4.2e-06) at (th'=0.48, m=0.00, Qw=0.0329) | rest 0.001700 | inf 0.001700 | margin -0.144e-3 = -32.4 s.e. | flags Qw 0 Lam 2
+   R_m  : fine 0.001923 (4.2e-06) at (th'=0.48, m=0.00, Qw=0.0329) | rest 0.001700 | inf 0.001700 | margin -0.144e-3 = -32.4 s.e. | flags Qw 0 Lam 2
+alpha= 2.50 | U_lin 0.001636 (8.6e-07) | grid-fine offset on 14 common points: max +0.110e-3, min +0.014e-3
+   R_sem: fine 0.002325 (7.9e-06) at (th'=0.16, m=0.00, Qw=0.1050) | rest 0.002702 | inf 0.002325 | margin +0.689e-3 = +86.2 s.e. | flags Qw 0 Lam 0
+   R_pos: fine 0.001857 (4.5e-06) at (th'=0.48, m=0.00, Qw=0.0364) | rest 0.001506 | inf 0.001506 | margin -0.130e-3 = -28.2 s.e. | flags Qw 0 Lam 1
+   R_m  : fine 0.001857 (4.5e-06) at (th'=0.48, m=0.00, Qw=0.0364) | rest 0.001506 | inf 0.001506 | margin -0.130e-3 = -28.2 s.e. | flags Qw 0 Lam 1
+alpha= 3.00 | U_lin 0.001473 (5.3e-07) | grid-fine offset on 8 common points: max +0.071e-3, min +0.029e-3
+   R_sem: fine 0.002355 (8.7e-06) at (th'=0.16, m=0.00, Qw=0.1122) | rest 0.002798 | inf 0.002355 | margin +0.882e-3 = +101.1 s.e. | flags Qw 0 Lam 0
+   R_pos: fine 0.001824 (4.8e-06) at (th'=0.48, m=0.00, Qw=0.0384) | rest 0.001392 | inf 0.001392 | margin -0.081e-3 = -16.8 s.e. | flags Qw 0 Lam 0
+   R_m  : fine 0.001824 (4.8e-06) at (th'=0.48, m=0.00, Qw=0.0384) | rest 0.001392 | inf 0.001392 | margin -0.081e-3 = -16.8 s.e. | flags Qw 0 Lam 0
+alpha= 4.00 | U_lin 0.001239 (2.1e-07) | grid-fine offset on 6 common points: max +0.079e-3, min +0.046e-3
+   R_sem: fine 0.002430 (9.7e-06) at (th'=0.16, m=0.00, Qw=0.1187) | rest 0.002880 | inf 0.002430 | margin +1.191e-3 = +122.4 s.e. | flags Qw 0 Lam 0
+   R_pos: fine 0.001802 (5.1e-06) at (th'=0.48, m=0.00, Qw=0.0405) | rest 0.001151 | inf 0.001151 | margin -0.088e-3 = -17.2 s.e. | flags Qw 0 Lam 0
+   R_m  : fine 0.001802 (5.1e-06) at (th'=0.48, m=0.00, Qw=0.0405) | rest 0.001151 | inf 0.001151 | margin -0.088e-3 = -17.2 s.e. | flags Qw 0 Lam 0

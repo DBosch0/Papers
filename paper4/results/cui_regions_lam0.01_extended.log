@@ -1,0 +1,30 @@
+# checkpoint cui_regions_extended_M.npz
+# cui_regions.py lam=0.01 N=100000 (seed 13), 10 batches; regions R_sem={|th'|<=0.16}, R_pos={|th'|>=0.16}, R_m={|m|<=0.06}; U_lin from ../results/cui_linub_lam0.01.log
+# fine: inf over the fine N=1e5 point set within the region (min over Qw by spline), with its s.e. and location;
+# rest: min of the N=4000 full grid over region points outside the fine set, shifted down by the largest offset
+#       (grid - fine) on common points with e within 0.5e-3 of the fine minimum; region inf = min(fine, rest).
+# margin = region inf - U_lin, in units of the combined s.e.; flags: Qw at grid edge / Lam at grid edge (counts).
+alpha= 1.00 | U_lin 0.002287 (8.1e-06) | grid-fine offset on 29 common points: max +0.108e-3, min +0.011e-3
+   R_sem: fine 0.0021864575 (9.7e-06; 10-batch 5.6e-06) at (th'=0.00, m=0.24, Qw=0.0287) | rest 0.0045775459 | inf 0.0021864575 | margin -0.101e-3 = -7.9 s.e. | source=fine | flags Qw 0 Lam 3
+   R_pos: fine 0.0022895753 (9.2e-06; 10-batch 5.9e-06) at (th'=0.16, m=0.21, Qw=0.0395) | rest 0.0023260028 | inf 0.0022895753 | margin +0.003e-3 = +0.2 s.e. | source=fine | flags Qw 0 Lam 3
+   R_m  : fine 0.0023261430 (7.2e-06; 10-batch 5.3e-06) at (th'=0.32, m=0.00, Qw=0.0431) | rest 0.0029829251 | inf 0.0023261430 | margin +0.039e-3 = +3.6 s.e. | source=fine | flags Qw 0 Lam 3
+alpha= 1.10 | U_lin nan (nan) | grid-fine offset on 32 common points: max +0.105e-3, min +0.010e-3
+   R_sem: fine 0.0021858759 (8.8e-06; 10-batch 4.9e-06) at (th'=0.00, m=0.24, Qw=0.0315) | rest 0.0045910180 | inf 0.0021858759 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 3
+   R_pos: fine 0.0022745969 (5.6e-06; 10-batch 4.1e-06) at (th'=0.44, m=0.00, Qw=0.0278) | rest 0.0023103212 | inf 0.0022745969 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 4
+   R_m  : fine 0.0022745969 (5.6e-06; 10-batch 4.1e-06) at (th'=0.44, m=0.00, Qw=0.0278) | rest 0.0027570922 | inf 0.0022745969 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 4
+alpha= 1.15 | U_lin nan (nan) | grid-fine offset on 32 common points: max +0.101e-3, min +0.011e-3
+   R_sem: fine 0.0021867840 (9.0e-06; 10-batch 5.0e-06) at (th'=0.00, m=0.24, Qw=0.0322) | rest 0.0046050777 | inf 0.0021867840 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 3
+   R_pos: fine 0.0022443021 (5.7e-06; 10-batch 4.2e-06) at (th'=0.44, m=0.00, Qw=0.0277) | rest 0.0022976725 | inf 0.0022443021 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 4
+   R_m  : fine 0.0022443021 (5.7e-06; 10-batch 4.2e-06) at (th'=0.44, m=0.00, Qw=0.0277) | rest 0.0026615294 | inf 0.0022443021 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 4
+alpha= 1.20 | U_lin nan (nan) | grid-fine offset on 32 common points: max +0.102e-3, min +0.009e-3
+   R_sem: fine 0.0021894535 (9.2e-06; 10-batch 5.2e-06) at (th'=0.00, m=0.24, Qw=0.0328) | rest 0.0046174090 | inf 0.0021894535 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 2
+   R_pos: fine 0.0022156188 (5.0e-06; 10-batch 3.6e-06) at (th'=0.48, m=0.00, Qw=0.0248) | rest 0.0022792515 | inf 0.0022156188 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 4
+   R_m  : fine 0.0022156188 (5.0e-06; 10-batch 3.6e-06) at (th'=0.48, m=0.00, Qw=0.0248) | rest 0.0025697160 | inf 0.0022156188 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 4
+alpha= 1.25 | U_lin 0.002271 (2.9e-06) | grid-fine offset on 32 common points: max +0.104e-3, min +0.005e-3
+   R_sem: fine 0.0021933456 (9.4e-06; 10-batch 5.3e-06) at (th'=0.00, m=0.24, Qw=0.0335) | rest 0.0046309040 | inf 0.0021933456 | margin -0.078e-3 = -7.9 s.e. | source=fine | flags Qw 0 Lam 2
+   R_pos: fine 0.0021832695 (5.1e-06; 10-batch 3.7e-06) at (th'=0.48, m=0.00, Qw=0.0249) | rest 0.0022542491 | inf 0.0021832695 | margin -0.088e-3 = -15.0 s.e. | source=fine | flags Qw 0 Lam 4
+   R_m  : fine 0.0021832695 (5.1e-06; 10-batch 3.7e-06) at (th'=0.48, m=0.00, Qw=0.0249) | rest 0.0024843299 | inf 0.0021832695 | margin -0.088e-3 = -15.0 s.e. | source=fine | flags Qw 0 Lam 4
+alpha= 1.30 | U_lin nan (nan) | grid-fine offset on 31 common points: max +0.105e-3, min +0.003e-3
+   R_sem: fine 0.0021977035 (9.5e-06; 10-batch 5.4e-06) at (th'=0.00, m=0.24, Qw=0.0342) | rest 0.0046476453 | inf 0.0021977035 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 2
+   R_pos: fine 0.0021541232 (5.2e-06; 10-batch 3.7e-06) at (th'=0.48, m=0.00, Qw=0.0249) | rest 0.0022328712 | inf 0.0021541232 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 4
+   R_m  : fine 0.0021541232 (5.2e-06; 10-batch 3.7e-06) at (th'=0.48, m=0.00, Qw=0.0249) | rest 0.0024069074 | inf 0.0021541232 | margin +nane-3 = +nan s.e. | source=fine | flags Qw 0 Lam 4

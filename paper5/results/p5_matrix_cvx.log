@@ -1,0 +1,36 @@
+# p5_matrix_cvx.py: numerical checks for k >= 1 matrix upper-bound mechanisms
+# === 1. Nuclear-norm variational identity (lem:nuc_red) ===
+k=2  max_err(full_rank)=8.882e-16  max_err(rank_k-1, eta=1e-9)=7.829e-08
+k=3  max_err(full_rank)=1.776e-15  max_err(rank_k-1, eta=1e-9)=2.688e-08
+k=4  max_err(full_rank)=1.776e-15  max_err(rank_k-1, eta=1e-9)=5.615e-08
+
+# === 2. Matrix quadratic T_in^{Phi_K, Q_R}[B] (lem:tinquad_k) ===
+r=1  max|step - integral|=1.110e-16  max|step - GH26|=2.066e-11
+r=2  max|step - integral|=3.331e-16
+midpoint convexity B -> T_in (r=1, n_pairs=200): max_d=-4.808e-05  min_d=-5.780e-02  (convex <=> d<=0)
+midpoint convexity B -> T_in (r=2, n_pairs=200): max_d=-5.423e-04  min_d=-4.016e-02  (convex <=> d<=0)
+
+# === 3. Stiefel one-body functional psi^{St}_H(q) (prop:stiefel_cvx) ===
+k=1 RS spherical benchmark check (q in {0.25, 0.8, 1.5}): max_err < 1.0e-11
+Stiefel convexity k=2 r=1 (H=0 , n_pairs=150): min_gap= 5.654e-03  median_gap= 8.199e-02  (convex <=> gap>=0)
+Stiefel convexity k=2 r=1 (H!=0, n_pairs=150): min_gap= 4.244e-03  median_gap= 7.437e-02  (convex <=> gap>=0)
+Stiefel convexity k=2 r=2 (H=0 , n_pairs=150): min_gap= 1.294e-02  median_gap= 5.608e-02  (convex <=> gap>=0)
+Stiefel convexity k=2 r=2 (H!=0, n_pairs=150): min_gap= 3.975e-03  median_gap= 4.699e-02  (convex <=> gap>=0)
+
+# === 4. Matrix fixed-type convexity hyp:Ctype_k on full 2x2 PSD paths ===
+r=0 (N=26) unsliced psi_f on cube2 (f=2.5*t1*t2): min_gap=-2.162e+00  frac(gap<-1e-6)=0.258
+r=0 (N=26) mag-only g_m on cube2+corr_field: min_gap=-2.788e+00  frac(gap<-1e-6)=0.265
+r=0 (N=26) mag-only g_m on asym4(f_bg=0)   : min_gap=-7.130e-02  frac(gap<-1e-6)=0.060
+r=0 (N=26) fixed-type g_nu on cube2    (n=200): min_gap= 5.963e-03  min(gap/|dq|^2)= 1.015e-03  frac(gap<-1e-8)=0.000
+r=0 (N=26) fixed-type g_nu on binary2  (n=200): min_gap= 2.458e-03  min(gap/|dq|^2)= 3.681e-04  frac(gap<-1e-8)=0.000
+r=0 (N=26) fixed-type g_nu on potts3   (n=200): min_gap= 2.524e-03  min(gap/|dq|^2)= 6.954e-04  frac(gap<-1e-8)=0.000
+r=0 (N=26) fixed-type g_nu on asym4    (n=200): min_gap= 4.462e-04  min(gap/|dq|^2)= 3.457e-04  frac(gap<-1e-8)=0.000
+r=1 (N=12) unsliced psi_f on cube2 (f=2.5*t1*t2): min_gap=-9.479e-01  frac(gap<-1e-6)=0.227
+r=1 (N=12) mag-only g_m on cube2+corr_field: min_gap=-2.293e+00  frac(gap<-1e-6)=0.160
+r=1 (N=12) mag-only g_m on asym4(f_bg=0)   : min_gap= 9.218e-04  frac(gap<-1e-6)=0.000
+r=1 (N=12) fixed-type g_nu on cube2    (n=125): min_gap= 1.217e-02  min(gap/|dq|^2)= 1.311e-03  frac(gap<-1e-8)=0.000
+r=1 (N=12) fixed-type g_nu on binary2  (n=125): min_gap= 2.368e-03  min(gap/|dq|^2)= 5.464e-04  frac(gap<-1e-8)=0.000
+r=1 (N=12) fixed-type g_nu on potts3   (n=125): min_gap= 1.333e-03  min(gap/|dq|^2)= 5.688e-04  frac(gap<-1e-8)=0.000
+r=1 (N=12) fixed-type g_nu on asym4    (n=125): min_gap= 2.626e-03  min(gap/|dq|^2)= 4.614e-04  frac(gap<-1e-8)=0.000
+
+# elapsed: 130.9 s

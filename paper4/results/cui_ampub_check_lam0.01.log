@@ -1,0 +1,344 @@
+# cui_ampub_check.py: finite-d GAMP (beta=1000, T=15, adaptive schedule), exact objective eq:risk at d=2000, seeds 1-10;
+# run under the name cui_ampub_finite_draft.py (identical code; ghnodes imported from the draft of cui_ampub.py). State evolution with the same
+# settings (N=2e4, seed 5): alpha=1 pos 2.2017e-3 (s.e. 0.017e-3), alpha=2 sem 1.8099e-3 (0.004e-3) (results/cui_ampub_se_explore.log)
+## 1.0_pos seed 1
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=1
+t= 1 Qw=0.0182 taux=15.077 exact risk=2.42527e-3
+t= 2 Qw=0.0250 taux=16.301 exact risk=2.30312e-3
+t= 3 Qw=0.0243 taux=16.942 exact risk=2.27368e-3
+t= 4 Qw=0.0248 taux=16.718 exact risk=2.25198e-3
+t= 5 Qw=0.0247 taux=16.604 exact risk=2.23458e-3
+t= 6 Qw=0.0250 taux=16.328 exact risk=2.22198e-3
+t= 7 Qw=0.0249 taux=16.394 exact risk=2.22073e-3
+t= 8 Qw=0.0248 taux=16.429 exact risk=2.21778e-3
+t= 9 Qw=0.0249 taux=16.426 exact risk=2.21785e-3
+t=10 Qw=0.0247 taux=16.415 exact risk=2.21781e-3
+t=11 Qw=0.0250 taux=16.417 exact risk=2.21964e-3
+t=12 Qw=0.0247 taux=16.384 exact risk=2.22017e-3
+t=13 Qw=0.0250 taux=16.379 exact risk=2.22118e-3
+t=14 Qw=0.0247 taux=16.369 exact risk=2.22147e-3
+t=15 Qw=0.0250 taux=16.374 exact risk=2.22159e-3
+## 1.0_pos seed 2
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=2
+t= 1 Qw=0.0169 taux=15.203 exact risk=2.27020e-3
+t= 2 Qw=0.0217 taux=16.418 exact risk=2.15629e-3
+t= 3 Qw=0.0224 taux=16.593 exact risk=2.13794e-3
+t= 4 Qw=0.0221 taux=16.776 exact risk=2.13114e-3
+t= 5 Qw=0.0217 taux=16.389 exact risk=2.12645e-3
+t= 6 Qw=0.0216 taux=16.508 exact risk=2.11773e-3
+t= 7 Qw=0.0217 taux=16.540 exact risk=2.11199e-3
+t= 8 Qw=0.0218 taux=16.648 exact risk=2.11511e-3
+t= 9 Qw=0.0217 taux=16.678 exact risk=2.11524e-3
+t=10 Qw=0.0216 taux=16.643 exact risk=2.11080e-3
+t=11 Qw=0.0216 taux=16.723 exact risk=2.11033e-3
+t=12 Qw=0.0216 taux=16.734 exact risk=2.11037e-3
+t=13 Qw=0.0215 taux=16.834 exact risk=2.11065e-3
+t=14 Qw=0.0216 taux=16.752 exact risk=2.10915e-3
+t=15 Qw=0.0216 taux=16.730 exact risk=2.10843e-3
+## 1.0_pos seed 3
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=3
+t= 1 Qw=0.0190 taux=15.226 exact risk=2.35789e-3
+t= 2 Qw=0.0246 taux=15.721 exact risk=2.22987e-3
+t= 3 Qw=0.0236 taux=16.244 exact risk=2.17578e-3
+t= 4 Qw=0.0234 taux=16.382 exact risk=2.16629e-3
+t= 5 Qw=0.0235 taux=16.266 exact risk=2.15573e-3
+t= 6 Qw=0.0236 taux=16.085 exact risk=2.15036e-3
+t= 7 Qw=0.0237 taux=15.947 exact risk=2.14533e-3
+t= 8 Qw=0.0236 taux=15.997 exact risk=2.14558e-3
+t= 9 Qw=0.0236 taux=16.103 exact risk=2.14669e-3
+t=10 Qw=0.0235 taux=16.150 exact risk=2.14696e-3
+t=11 Qw=0.0235 taux=16.171 exact risk=2.14701e-3
+t=12 Qw=0.0235 taux=16.138 exact risk=2.14619e-3
+t=13 Qw=0.0235 taux=16.107 exact risk=2.14591e-3
+t=14 Qw=0.0236 taux=16.090 exact risk=2.14562e-3
+t=15 Qw=0.0236 taux=16.096 exact risk=2.14581e-3
+## 1.0_pos seed 4
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=4
+t= 1 Qw=0.0183 taux=15.186 exact risk=2.49038e-3
+t= 2 Qw=0.0233 taux=16.280 exact risk=2.33635e-3
+t= 3 Qw=0.0240 taux=17.581 exact risk=2.32480e-3
+t= 4 Qw=0.0241 taux=18.204 exact risk=2.34747e-3
+t= 5 Qw=0.0237 taux=17.781 exact risk=2.35443e-3
+t= 6 Qw=0.0228 taux=17.905 exact risk=2.34340e-3
+t= 7 Qw=0.0228 taux=18.166 exact risk=2.35217e-3
+t= 8 Qw=0.0241 taux=18.413 exact risk=2.35248e-3
+t= 9 Qw=0.0235 taux=17.858 exact risk=2.32345e-3
+t=10 Qw=0.0240 taux=17.584 exact risk=2.29668e-3
+t=11 Qw=0.0252 taux=17.440 exact risk=2.29699e-3
+t=12 Qw=0.0240 taux=17.330 exact risk=2.30082e-3
+t=13 Qw=0.0237 taux=16.845 exact risk=2.28376e-3
+t=14 Qw=0.0250 taux=16.702 exact risk=2.28246e-3
+t=15 Qw=0.0252 taux=16.694 exact risk=2.26659e-3
+## 1.0_pos seed 5
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=5
+t= 1 Qw=0.0163 taux=15.212 exact risk=2.27058e-3
+t= 2 Qw=0.0206 taux=16.511 exact risk=2.14646e-3
+t= 3 Qw=0.0213 taux=16.742 exact risk=2.13349e-3
+t= 4 Qw=0.0205 taux=16.189 exact risk=2.12610e-3
+t= 5 Qw=0.0210 taux=16.115 exact risk=2.12072e-3
+t= 6 Qw=0.0208 taux=16.019 exact risk=2.12425e-3
+t= 7 Qw=0.0211 taux=16.103 exact risk=2.13011e-3
+t= 8 Qw=0.0208 taux=16.031 exact risk=2.12855e-3
+t= 9 Qw=0.0211 taux=16.085 exact risk=2.13017e-3
+t=10 Qw=0.0208 taux=16.024 exact risk=2.12831e-3
+t=11 Qw=0.0212 taux=16.072 exact risk=2.13028e-3
+t=12 Qw=0.0208 taux=16.020 exact risk=2.12852e-3
+t=13 Qw=0.0212 taux=16.070 exact risk=2.13037e-3
+t=14 Qw=0.0208 taux=16.020 exact risk=2.12851e-3
+t=15 Qw=0.0212 taux=16.071 exact risk=2.13030e-3
+## 1.0_pos seed 6
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=6
+t= 1 Qw=0.0205 taux=15.103 exact risk=2.42341e-3
+t= 2 Qw=0.0256 taux=15.773 exact risk=2.27112e-3
+t= 3 Qw=0.0252 taux=16.080 exact risk=2.21859e-3
+t= 4 Qw=0.0248 taux=16.564 exact risk=2.22365e-3
+t= 5 Qw=0.0249 taux=16.428 exact risk=2.20476e-3
+t= 6 Qw=0.0248 taux=16.179 exact risk=2.20106e-3
+t= 7 Qw=0.0250 taux=16.046 exact risk=2.19729e-3
+t= 8 Qw=0.0250 taux=16.001 exact risk=2.19617e-3
+t= 9 Qw=0.0251 taux=15.983 exact risk=2.19555e-3
+t=10 Qw=0.0250 taux=15.997 exact risk=2.19587e-3
+t=11 Qw=0.0250 taux=16.015 exact risk=2.19595e-3
+t=12 Qw=0.0250 taux=16.021 exact risk=2.19597e-3
+t=13 Qw=0.0250 taux=16.020 exact risk=2.19595e-3
+t=14 Qw=0.0250 taux=16.015 exact risk=2.19590e-3
+t=15 Qw=0.0250 taux=16.013 exact risk=2.19588e-3
+## 1.0_pos seed 7
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=7
+t= 1 Qw=0.0183 taux=15.168 exact risk=2.34789e-3
+t= 2 Qw=0.0235 taux=16.468 exact risk=2.21410e-3
+t= 3 Qw=0.0233 taux=16.410 exact risk=2.17903e-3
+t= 4 Qw=0.0225 taux=16.497 exact risk=2.16132e-3
+t= 5 Qw=0.0229 taux=16.572 exact risk=2.15243e-3
+t= 6 Qw=0.0225 taux=16.643 exact risk=2.14320e-3
+t= 7 Qw=0.0225 taux=16.851 exact risk=2.14358e-3
+t= 8 Qw=0.0223 taux=17.007 exact risk=2.14143e-3
+t= 9 Qw=0.0224 taux=16.897 exact risk=2.13850e-3
+t=10 Qw=0.0225 taux=16.921 exact risk=2.13939e-3
+t=11 Qw=0.0223 taux=16.875 exact risk=2.13890e-3
+t=12 Qw=0.0225 taux=16.809 exact risk=2.13881e-3
+t=13 Qw=0.0225 taux=16.778 exact risk=2.13656e-3
+t=14 Qw=0.0224 taux=16.804 exact risk=2.14031e-3
+t=15 Qw=0.0224 taux=16.873 exact risk=2.14039e-3
+## 1.0_pos seed 8
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=8
+t= 1 Qw=0.0196 taux=15.133 exact risk=2.45365e-3
+t= 2 Qw=0.0252 taux=16.520 exact risk=2.32275e-3
+t= 3 Qw=0.0244 taux=16.595 exact risk=2.28225e-3
+t= 4 Qw=0.0235 taux=16.801 exact risk=2.27051e-3
+t= 5 Qw=0.0238 taux=16.467 exact risk=2.23906e-3
+t= 6 Qw=0.0241 taux=16.576 exact risk=2.23271e-3
+t= 7 Qw=0.0239 taux=16.728 exact risk=2.22774e-3
+t= 8 Qw=0.0240 taux=16.739 exact risk=2.22499e-3
+t= 9 Qw=0.0238 taux=16.773 exact risk=2.22511e-3
+t=10 Qw=0.0237 taux=16.731 exact risk=2.22276e-3
+t=11 Qw=0.0238 taux=16.828 exact risk=2.22483e-3
+t=12 Qw=0.0237 taux=16.929 exact risk=2.22575e-3
+t=13 Qw=0.0236 taux=16.955 exact risk=2.22505e-3
+t=14 Qw=0.0236 taux=17.013 exact risk=2.22953e-3
+t=15 Qw=0.0234 taux=17.152 exact risk=2.22898e-3
+## 1.0_pos seed 9
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=9
+t= 1 Qw=0.0196 taux=15.085 exact risk=2.46770e-3
+t= 2 Qw=0.0271 taux=16.189 exact risk=2.33106e-3
+t= 3 Qw=0.0268 taux=16.536 exact risk=2.29402e-3
+t= 4 Qw=0.0263 taux=16.727 exact risk=2.27549e-3
+t= 5 Qw=0.0268 taux=16.595 exact risk=2.26406e-3
+t= 6 Qw=0.0267 taux=16.511 exact risk=2.25705e-3
+t= 7 Qw=0.0268 taux=16.338 exact risk=2.25319e-3
+t= 8 Qw=0.0269 taux=16.191 exact risk=2.25203e-3
+t= 9 Qw=0.0270 taux=16.139 exact risk=2.25076e-3
+t=10 Qw=0.0270 taux=16.120 exact risk=2.25083e-3
+t=11 Qw=0.0270 taux=16.117 exact risk=2.25061e-3
+t=12 Qw=0.0270 taux=16.113 exact risk=2.25065e-3
+t=13 Qw=0.0270 taux=16.109 exact risk=2.25058e-3
+t=14 Qw=0.0270 taux=16.109 exact risk=2.25060e-3
+t=15 Qw=0.0270 taux=16.108 exact risk=2.25060e-3
+## 1.0_pos seed 10
+# finite-d GAMP alpha=1.0 thp=0.0 m=0.247 beta=1000.0 d=2000 seed=10
+t= 1 Qw=0.0187 taux=15.194 exact risk=2.29442e-3
+t= 2 Qw=0.0232 taux=15.821 exact risk=2.16881e-3
+t= 3 Qw=0.0226 taux=15.981 exact risk=2.13812e-3
+t= 4 Qw=0.0226 taux=16.128 exact risk=2.12928e-3
+t= 5 Qw=0.0224 taux=16.194 exact risk=2.11356e-3
+t= 6 Qw=0.0223 taux=16.381 exact risk=2.11709e-3
+t= 7 Qw=0.0222 taux=16.579 exact risk=2.11569e-3
+t= 8 Qw=0.0221 taux=16.623 exact risk=2.11683e-3
+t= 9 Qw=0.0220 taux=16.575 exact risk=2.12091e-3
+t=10 Qw=0.0222 taux=16.695 exact risk=2.11739e-3
+t=11 Qw=0.0223 taux=16.700 exact risk=2.12162e-3
+t=12 Qw=0.0220 taux=16.505 exact risk=2.12439e-3
+t=13 Qw=0.0222 taux=16.571 exact risk=2.11671e-3
+t=14 Qw=0.0224 taux=16.656 exact risk=2.12247e-3
+t=15 Qw=0.0220 taux=16.447 exact risk=2.12215e-3
+## 2.0_sem seed 1
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=1
+t= 1 Qw=0.0076 taux=12.500 exact risk=1.87944e-3
+t= 2 Qw=0.0103 taux=12.135 exact risk=1.82528e-3
+t= 3 Qw=0.0108 taux=12.082 exact risk=1.81478e-3
+t= 4 Qw=0.0109 taux=12.063 exact risk=1.81315e-3
+t= 5 Qw=0.0110 taux=12.064 exact risk=1.81255e-3
+t= 6 Qw=0.0110 taux=12.063 exact risk=1.81250e-3
+t= 7 Qw=0.0109 taux=12.063 exact risk=1.81252e-3
+t= 8 Qw=0.0109 taux=12.063 exact risk=1.81252e-3
+t= 9 Qw=0.0109 taux=12.063 exact risk=1.81252e-3
+t=10 Qw=0.0109 taux=12.063 exact risk=1.81252e-3
+t=11 Qw=0.0109 taux=12.063 exact risk=1.81252e-3
+t=12 Qw=0.0109 taux=12.063 exact risk=1.81252e-3
+t=13 Qw=0.0109 taux=12.063 exact risk=1.81252e-3
+t=14 Qw=0.0109 taux=12.063 exact risk=1.81252e-3
+t=15 Qw=0.0109 taux=12.063 exact risk=1.81252e-3
+## 2.0_sem seed 2
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=2
+t= 1 Qw=0.0074 taux=12.602 exact risk=1.84965e-3
+t= 2 Qw=0.0106 taux=12.163 exact risk=1.79793e-3
+t= 3 Qw=0.0109 taux=12.034 exact risk=1.79046e-3
+t= 4 Qw=0.0109 taux=12.015 exact risk=1.78878e-3
+t= 5 Qw=0.0109 taux=12.014 exact risk=1.78847e-3
+t= 6 Qw=0.0109 taux=12.014 exact risk=1.78836e-3
+t= 7 Qw=0.0109 taux=12.013 exact risk=1.78834e-3
+t= 8 Qw=0.0109 taux=12.012 exact risk=1.78834e-3
+t= 9 Qw=0.0109 taux=12.012 exact risk=1.78835e-3
+t=10 Qw=0.0109 taux=12.012 exact risk=1.78835e-3
+t=11 Qw=0.0109 taux=12.012 exact risk=1.78835e-3
+t=12 Qw=0.0109 taux=12.012 exact risk=1.78835e-3
+t=13 Qw=0.0109 taux=12.012 exact risk=1.78835e-3
+t=14 Qw=0.0109 taux=12.012 exact risk=1.78835e-3
+t=15 Qw=0.0109 taux=12.012 exact risk=1.78835e-3
+## 2.0_sem seed 3
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=3
+t= 1 Qw=0.0074 taux=12.507 exact risk=1.86888e-3
+t= 2 Qw=0.0103 taux=12.139 exact risk=1.81616e-3
+t= 3 Qw=0.0107 taux=12.083 exact risk=1.80872e-3
+t= 4 Qw=0.0108 taux=12.081 exact risk=1.80687e-3
+t= 5 Qw=0.0108 taux=12.080 exact risk=1.80681e-3
+t= 6 Qw=0.0108 taux=12.083 exact risk=1.80669e-3
+t= 7 Qw=0.0108 taux=12.083 exact risk=1.80669e-3
+t= 8 Qw=0.0108 taux=12.083 exact risk=1.80670e-3
+t= 9 Qw=0.0108 taux=12.083 exact risk=1.80669e-3
+t=10 Qw=0.0108 taux=12.083 exact risk=1.80669e-3
+t=11 Qw=0.0108 taux=12.083 exact risk=1.80669e-3
+t=12 Qw=0.0108 taux=12.083 exact risk=1.80669e-3
+t=13 Qw=0.0108 taux=12.083 exact risk=1.80669e-3
+t=14 Qw=0.0108 taux=12.083 exact risk=1.80669e-3
+t=15 Qw=0.0108 taux=12.083 exact risk=1.80669e-3
+## 2.0_sem seed 4
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=4
+t= 1 Qw=0.0074 taux=12.550 exact risk=1.87687e-3
+t= 2 Qw=0.0100 taux=12.277 exact risk=1.82362e-3
+t= 3 Qw=0.0108 taux=12.281 exact risk=1.81373e-3
+t= 4 Qw=0.0107 taux=12.263 exact risk=1.81240e-3
+t= 5 Qw=0.0107 taux=12.258 exact risk=1.81201e-3
+t= 6 Qw=0.0107 taux=12.259 exact risk=1.81195e-3
+t= 7 Qw=0.0107 taux=12.260 exact risk=1.81192e-3
+t= 8 Qw=0.0107 taux=12.260 exact risk=1.81191e-3
+t= 9 Qw=0.0107 taux=12.260 exact risk=1.81192e-3
+t=10 Qw=0.0107 taux=12.260 exact risk=1.81192e-3
+t=11 Qw=0.0107 taux=12.260 exact risk=1.81192e-3
+t=12 Qw=0.0107 taux=12.260 exact risk=1.81192e-3
+t=13 Qw=0.0107 taux=12.260 exact risk=1.81192e-3
+t=14 Qw=0.0107 taux=12.260 exact risk=1.81192e-3
+t=15 Qw=0.0107 taux=12.260 exact risk=1.81192e-3
+## 2.0_sem seed 5
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=5
+t= 1 Qw=0.0070 taux=12.573 exact risk=1.86103e-3
+t= 2 Qw=0.0102 taux=12.244 exact risk=1.81048e-3
+t= 3 Qw=0.0105 taux=12.141 exact risk=1.80378e-3
+t= 4 Qw=0.0105 taux=12.122 exact risk=1.80224e-3
+t= 5 Qw=0.0105 taux=12.123 exact risk=1.80196e-3
+t= 6 Qw=0.0105 taux=12.125 exact risk=1.80196e-3
+t= 7 Qw=0.0105 taux=12.127 exact risk=1.80193e-3
+t= 8 Qw=0.0105 taux=12.127 exact risk=1.80192e-3
+t= 9 Qw=0.0105 taux=12.127 exact risk=1.80192e-3
+t=10 Qw=0.0105 taux=12.126 exact risk=1.80192e-3
+t=11 Qw=0.0105 taux=12.126 exact risk=1.80192e-3
+t=12 Qw=0.0105 taux=12.126 exact risk=1.80192e-3
+t=13 Qw=0.0105 taux=12.126 exact risk=1.80192e-3
+t=14 Qw=0.0105 taux=12.126 exact risk=1.80192e-3
+t=15 Qw=0.0105 taux=12.126 exact risk=1.80192e-3
+## 2.0_sem seed 6
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=6
+t= 1 Qw=0.0076 taux=12.568 exact risk=1.86121e-3
+t= 2 Qw=0.0103 taux=12.181 exact risk=1.81128e-3
+t= 3 Qw=0.0107 taux=12.134 exact risk=1.80277e-3
+t= 4 Qw=0.0108 taux=12.129 exact risk=1.80113e-3
+t= 5 Qw=0.0108 taux=12.134 exact risk=1.80079e-3
+t= 6 Qw=0.0108 taux=12.134 exact risk=1.80073e-3
+t= 7 Qw=0.0108 taux=12.135 exact risk=1.80074e-3
+t= 8 Qw=0.0108 taux=12.136 exact risk=1.80075e-3
+t= 9 Qw=0.0108 taux=12.137 exact risk=1.80075e-3
+t=10 Qw=0.0108 taux=12.137 exact risk=1.80075e-3
+t=11 Qw=0.0108 taux=12.137 exact risk=1.80075e-3
+t=12 Qw=0.0108 taux=12.137 exact risk=1.80075e-3
+t=13 Qw=0.0108 taux=12.137 exact risk=1.80075e-3
+t=14 Qw=0.0108 taux=12.137 exact risk=1.80075e-3
+t=15 Qw=0.0108 taux=12.137 exact risk=1.80075e-3
+## 2.0_sem seed 7
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=7
+t= 1 Qw=0.0072 taux=12.445 exact risk=1.87746e-3
+t= 2 Qw=0.0105 taux=12.117 exact risk=1.82502e-3
+t= 3 Qw=0.0108 taux=12.047 exact risk=1.81790e-3
+t= 4 Qw=0.0109 taux=12.045 exact risk=1.81582e-3
+t= 5 Qw=0.0109 taux=12.039 exact risk=1.81551e-3
+t= 6 Qw=0.0109 taux=12.038 exact risk=1.81546e-3
+t= 7 Qw=0.0109 taux=12.039 exact risk=1.81546e-3
+t= 8 Qw=0.0109 taux=12.040 exact risk=1.81546e-3
+t= 9 Qw=0.0109 taux=12.040 exact risk=1.81546e-3
+t=10 Qw=0.0109 taux=12.040 exact risk=1.81546e-3
+t=11 Qw=0.0109 taux=12.040 exact risk=1.81546e-3
+t=12 Qw=0.0109 taux=12.040 exact risk=1.81546e-3
+t=13 Qw=0.0109 taux=12.040 exact risk=1.81546e-3
+t=14 Qw=0.0109 taux=12.040 exact risk=1.81546e-3
+t=15 Qw=0.0109 taux=12.040 exact risk=1.81546e-3
+## 2.0_sem seed 8
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=8
+t= 1 Qw=0.0070 taux=12.505 exact risk=1.88592e-3
+t= 2 Qw=0.0102 taux=12.213 exact risk=1.83115e-3
+t= 3 Qw=0.0106 taux=12.192 exact risk=1.82320e-3
+t= 4 Qw=0.0107 taux=12.193 exact risk=1.82133e-3
+t= 5 Qw=0.0107 taux=12.195 exact risk=1.82106e-3
+t= 6 Qw=0.0107 taux=12.196 exact risk=1.82105e-3
+t= 7 Qw=0.0107 taux=12.197 exact risk=1.82099e-3
+t= 8 Qw=0.0107 taux=12.197 exact risk=1.82099e-3
+t= 9 Qw=0.0107 taux=12.197 exact risk=1.82100e-3
+t=10 Qw=0.0107 taux=12.197 exact risk=1.82099e-3
+t=11 Qw=0.0107 taux=12.197 exact risk=1.82099e-3
+t=12 Qw=0.0107 taux=12.197 exact risk=1.82099e-3
+t=13 Qw=0.0107 taux=12.197 exact risk=1.82099e-3
+t=14 Qw=0.0107 taux=12.197 exact risk=1.82099e-3
+t=15 Qw=0.0107 taux=12.197 exact risk=1.82099e-3
+## 2.0_sem seed 9
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=9
+t= 1 Qw=0.0077 taux=12.436 exact risk=1.87107e-3
+t= 2 Qw=0.0104 taux=11.996 exact risk=1.81747e-3
+t= 3 Qw=0.0107 taux=11.917 exact risk=1.80867e-3
+t= 4 Qw=0.0108 taux=11.921 exact risk=1.80678e-3
+t= 5 Qw=0.0109 taux=11.923 exact risk=1.80647e-3
+t= 6 Qw=0.0109 taux=11.927 exact risk=1.80634e-3
+t= 7 Qw=0.0109 taux=11.927 exact risk=1.80635e-3
+t= 8 Qw=0.0109 taux=11.927 exact risk=1.80635e-3
+t= 9 Qw=0.0109 taux=11.927 exact risk=1.80635e-3
+t=10 Qw=0.0109 taux=11.927 exact risk=1.80635e-3
+t=11 Qw=0.0109 taux=11.927 exact risk=1.80635e-3
+t=12 Qw=0.0109 taux=11.927 exact risk=1.80635e-3
+t=13 Qw=0.0109 taux=11.927 exact risk=1.80635e-3
+t=14 Qw=0.0109 taux=11.927 exact risk=1.80635e-3
+t=15 Qw=0.0109 taux=11.927 exact risk=1.80635e-3
+## 2.0_sem seed 10
+# finite-d GAMP alpha=2.0 thp=0.647 m=0.0 beta=1000.0 d=2000 seed=10
+t= 1 Qw=0.0072 taux=12.678 exact risk=1.86475e-3
+t= 2 Qw=0.0096 taux=12.352 exact risk=1.81613e-3
+t= 3 Qw=0.0101 taux=12.353 exact risk=1.80825e-3
+t= 4 Qw=0.0102 taux=12.385 exact risk=1.80621e-3
+t= 5 Qw=0.0103 taux=12.384 exact risk=1.80576e-3
+t= 6 Qw=0.0102 taux=12.379 exact risk=1.80574e-3
+t= 7 Qw=0.0102 taux=12.377 exact risk=1.80573e-3
+t= 8 Qw=0.0103 taux=12.377 exact risk=1.80571e-3
+t= 9 Qw=0.0102 taux=12.377 exact risk=1.80572e-3
+t=10 Qw=0.0102 taux=12.377 exact risk=1.80571e-3
+t=11 Qw=0.0102 taux=12.377 exact risk=1.80571e-3
+t=12 Qw=0.0102 taux=12.377 exact risk=1.80571e-3
+t=13 Qw=0.0102 taux=12.377 exact risk=1.80571e-3
+t=14 Qw=0.0102 taux=12.377 exact risk=1.80571e-3
+t=15 Qw=0.0102 taux=12.377 exact risk=1.80571e-3
+# summary (t=15): alpha=1 pos mean 2.1811e-3 s.e. 0.0184e-3 (10 seeds); alpha=2 sem mean 1.8071e-3 s.e. 0.0029e-3 (10 seeds)

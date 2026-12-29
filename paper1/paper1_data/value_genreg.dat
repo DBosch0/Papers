@@ -1,0 +1,7 @@
+# general convex regulariser, gamma=1, lambda=0.3, K=3, 12 seeds. Source: results/bengen_gamma1.log (bengen.py); p=240: results/bengen_gamma1_p240.log
+# p=240 error: the log uses the sample s.d.; here multiplied by sqrt((N-1)/N) to match the other rows (population s.d.)
+p val err cstar
+40 0.06291 0.00560 0.05111
+80 0.04714 0.00441 0.05111
+160 0.05508 0.00408 0.05111
+240 0.04968 0.00347 0.05111

@@ -1,0 +1,14 @@
+# rem_hiercond.py alpha=2.0  w_-=0.085786  window edge y*=0.292893
+(1) condensed fractions vs the cascade root
+  gamma=log2 m=0.291504 (B0*=0.29151)  m_L=w_- m/s=0.107548 (A0*=0.10755)  1-N0=0.291504
+  gamma=1    m=0.616463 (B0*=0.61646)  m_L=w_- m/s=0.320084 (A0*=0.32008)  1-N0=0.616463
+  gamma=1.5  m=0.858904 (B0*=0.8589)  m_L=w_- m/s=0.640668 (A0*=0.64067)  1-N0=0.858904
+(2) two-phase formula
+  s=0.600000  constrained min f=0.11082562  I_q=0.11082562  annealed f(0)=0.11082562  f non-decreasing: True
+  s=0.400000  constrained min f=0.31629073  I_q=0.31629073  annealed f(0)=0.31629073  f non-decreasing: True
+  s=0.300000  constrained min f=0.50397280  I_q=0.50397280  annealed f(0)=0.50397280  f non-decreasing: True
+  s=0.250000  constrained min f=0.63687376  I_q=0.63687376  annealed f(0)=0.63629436  f non-decreasing: True
+  s=0.200000  constrained min f=0.81842263  I_q=0.81842263  annealed f(0)=0.80943791  f non-decreasing: True
+  s=0.165220  constrained min f=0.99999716  I_q=0.99999716  annealed f(0)=0.96569736  f non-decreasing: True
+  s=0.115008  constrained min f=1.50000421  I_q=1.50000421  annealed f(0)=1.27776159  f non-decreasing: True
+  s=0.100000  constrained min f=1.86035935  I_q=1.86035935  annealed f(0)=1.40258509  f non-decreasing: True

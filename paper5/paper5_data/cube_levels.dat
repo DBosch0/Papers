@@ -1,0 +1,6 @@
+# zero-temperature cascade values at alpha=2 (fig:cube), collected by code/p5_figdata.py from results/p5_quad.log (idx 0-1), results/p5_cubeK_rounded.log (idx 2) and results/p5_cubeK.log (idx 3). Do not edit by hand.
+idx value
+0 0.4878303
+1 0.4879219
+2 0.4882480
+3 0.4882522

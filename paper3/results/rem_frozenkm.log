@@ -1,0 +1,19 @@
+# Output of: python rem_frozenkm.py   (code/rem_frozenkm.py; paper3.tex prop:frozenkm, 2026-12-14)
+(1) monotonicity in t and inf_{a,t} G = -s/alpha
+  alpha=0.83 B0=0.56 a=0.5: G(t) = 0.52376127 0.32768190 0.14312069 0.14110805 0.14110805  G_inf=0.14110805
+  alpha=0.9 B0=0.3 a=2.0: G(t) = 0.31440796 0.20761884 0.09869476 0.09776164 0.09776164  G_inf=0.09776164
+  alpha=0.7 B0=0.8 a=0.1: G(t) = 1.45765708 1.12758853 0.83060702 0.82498346 0.82498346  G_inf=0.82498346
+  alpha=0.83 B0=0.56: inf_a G_inf=-0.004026649  -s/alpha=-0.004026649  direct inf_(a,t<=900) G=-0.004026649
+  alpha=0.9 B0=0.3: inf_a G_inf=0.018046656  -s/alpha=0.018046656  direct inf_(a,t<=900) G=0.018046656
+  alpha=0.7 B0=0.8: inf_a G_inf=-0.536960012  -s/alpha=-0.536960012  direct inf_(a,t<=900) G=-0.536960012
+(2) critical points of s_alpha on q in [0.005,0.995] (sign changes of the finite-difference derivative)
+  alpha=0.6: s(0.005)=+0.276306 s(0.995)=+32.5978  critical points: q=0.3900 (min, s=+0.227786)
+  alpha=0.8: s(0.005)=+0.137356 s(0.995)=+22.3423  critical points: q=0.5375 (min, s=+0.035306)
+  alpha=0.8330786: s(0.005)=+0.114375 s(0.995)=+20.6461  critical points: q=0.5650 (min, s=+0.000001)
+  alpha=0.86: s(0.005)=+0.095672 s(0.995)=+19.2656  critical points: q=0.5850 (min, s=-0.029721)
+  alpha=1.0: s(0.005)=-0.001593 s(0.995)=+12.0867  critical points: q=0.7075 (min, s=-0.204225)
+  alpha=1.2: s(0.005)=-0.140542 s(0.995)=+1.8311  critical points: q=0.9200 (min, s=-0.623424)
+(3) threshold: min_q s_alpha(q) = 0
+  alpha_c = 0.833078600, q* = 0.5639491, qhat* = 2.5763513, min s = 1.11e-16
+  RS equation: q* - E tanh^2(sqrt(qhat*) z) = -5.09e-09
+  compare: threshold of the frozen functional in results/rem_cubelift.log: 0.8330786 at B0* = 0.56395; Krauth-Mezard 0.83308

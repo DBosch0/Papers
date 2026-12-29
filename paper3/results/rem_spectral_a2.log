@@ -1,0 +1,9 @@
+# rem_spectral.py alpha=2.0; w'_- = 0.08579, w'_+ = 2.91421, window edge 1-alpha^(-1/2) = 0.29289
+gamma=0.3000  s_q=0.411113  sqrt(s_q)=0.641181  x_FM=0.641181  in_window=True
+   random code: min_q E = +1.65e-05 at q=0.01;  max over q<=0.6 of |E| = 1.01e-01
+gamma=1.0000  s_q=0.165220  sqrt(s_q)=0.406473  x_FM=0.398239  in_window=False
+   random code: min_q E = -1.21e-05 at q=0.58;  max over q<=0.6 of |E| = 1.21e-05
+gamma=0.6931  s_q=0.232521  sqrt(s_q)=0.482204  x_FM=0.481623  in_window=False
+   random code: min_q E = -3.71e-06 at q=0.05;  max over q<=0.6 of |E| = 9.27e-03
+   hypercube:   min_q E = -0.0604 at q=0.88
+# hypercube, gamma = log 2: Gordon 1 - sqrt(2/(pi alpha)) = 0.435810

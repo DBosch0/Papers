@@ -1,0 +1,18 @@
+# p5_twopoint_k.py
+# 1. two-point identity: max |lhs - rhs| over 10 random (a, b, nu, mu, q), by number of nodes
+r=0 N= 20: max_err = 7.678e-04
+r=0 N= 40: max_err = 4.087e-06
+r=0 N= 80: max_err = 6.269e-07
+r=0 N=160: max_err = 2.264e-09
+r=1 N= 12: max_err = 1.569e-07
+r=1 N= 20: max_err = 2.018e-08
+r=1 N= 32: max_err = 2.399e-10
+# 2. quadrature error of the midpoint gap of g_nu, as in part 4 of p5_matrix_cvx.py (10 pairs per set)
+r=0 cube2    N=26->80: max |change of gap| = 9.73e-04, min gap at N=80:  2.371e-02
+r=0 binary2  N=26->80: max |change of gap| = 3.18e-06, min gap at N=80:  7.112e-03
+r=0 potts3   N=26->80: max |change of gap| = 3.93e-05, min gap at N=80:  2.715e-03
+r=0 asym4    N=26->80: max |change of gap| = 6.71e-06, min gap at N=80:  7.204e-03
+r=1 cube2    N=12->24: max |change of gap| = 2.09e-04, min gap at N=24:  1.543e-02
+r=1 binary2  N=12->24: max |change of gap| = 4.10e-06, min gap at N=24:  2.356e-03
+r=1 potts3   N=12->24: max |change of gap| = 8.12e-04, min gap at N=24:  1.687e-02
+r=1 asym4    N=12->24: max |change of gap| = 2.32e-05, min gap at N=24:  3.028e-03

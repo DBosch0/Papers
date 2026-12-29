@@ -1,0 +1,20 @@
+# 1. Check T_in integral identity for Phi(y) = K |y|^2 / 2 (lam=5.0, K=1.5)
+max_abs_diff_rec_vs_integral = 2.220e-16
+
+# 2. Midpoint convexity of (b0, b1) -> T_in[b0, b1, 1] at r=2, lam=4.0 (100 random pairs each)
+# loss                   max_defect    min_defect    frac(d>0)
+quadratic y^2/2        -1.818e-05   -4.445e-02   0.000
+Huber sqrt(y^2+0.1)    -1.343e-05   -5.055e-02   0.000
+hinge^2 ((1-y)_+)^2/2  -1.172e-04   -1.338e-01   0.000
+quartic y^4/4          -1.546e-05   -1.226e-01   0.000
+
+# 3. Unconditional positive-temperature bounds at lam=1 (K=1) for Phi(y) = |y|^2 / 2
+alpha=1.0: S(1)=0.345976 (sqrt(2*S(1))=0.831837), secant_slope[0.99,1.00]=0.250752 (sqrt(2*slope)=0.708170)
+alpha=2.0: S(1)=0.346323 (sqrt(2*S(1))=0.832254), secant_slope[0.99,1.00]=0.250752 (sqrt(2*slope)=0.708170)
+
+# 4. Zero-temperature shared-cascade values sqrt(2*S) for Phi(y) = |y|^2 / 2
+alpha=1.0, 1-step (B0=0):    sqrt(2*S)=0.3201633  (kap1=8.4068, chi=0.01671)
+alpha=1.0, 1-step (B0 free): sqrt(2*S)=0.3201633  (B0=0.0000, kap1=8.4068, chi=0.01671)
+alpha=2.0, 1-step (B0=0):    sqrt(2*S)=0.4878303  (kap1=2.6903, chi=0.05334)
+alpha=2.0, 1-step (B0 free): sqrt(2*S)=0.4879219  (B0=0.1823, kap1=2.7432, chi=0.05108)
+alpha=2.0, 2-step (B0<B1):   sqrt(2*S)=0.4882481  (B0=0.1463, B1=0.9622, kap1=2.6151, kap2=5.1596, chi=0.02010)

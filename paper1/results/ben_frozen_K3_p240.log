@@ -1,0 +1,10 @@
+KAP=2.0 SRCSCALE=1 ONS=1 | eig Q_L: [0.0005 0.0045 0.0164 0.0321 0.0635 0.2082]  eig Q_R: [2.000e-04 3.300e-03 7.100e-03 4.000e-02 1.027e-01 9.395e-01]
+K=3 M=200000 | sign pattern: SL_v1v1 max=-0.007(<=0) SL_v2v2 min=0.030(>=0) SR_WW min=0.310(>=0) SR_rr max=-0.268(<=0)
+   Stein identities: |SL + chiR0/2| = 4.3e-11  |SR + a chiL0/2| = 5.6e-11  (|SL|=0.42 |SR|=0.36)
+p= 40 (12 seeds): (V1-V0)/n = 0.11791 +- 0.01155 vs const 0.09566 | Gram dev s=0,.5,1: 0.263 0.247 0.235 | response dev: 0.012 0.012 0.013 | min block margin 0.300 (mu=0.30) | res 2e-15
+        drift E[Gamma_1-Gamma_0] (max entry, rel): 0.0916 +- 0.0480   drift E[chi_1-chi_0]: 0.0044 +- 0.0017
+KAP=2.0 SRCSCALE=1 ONS=1 | eig Q_L: [0.0005 0.0045 0.0164 0.0321 0.0635 0.2082]  eig Q_R: [2.000e-04 3.300e-03 7.100e-03 4.000e-02 1.027e-01 9.395e-01]
+K=3 M=200000 | sign pattern: SL_v1v1 max=-0.007(<=0) SL_v2v2 min=0.030(>=0) SR_WW min=0.310(>=0) SR_rr max=-0.268(<=0)
+   Stein identities: |SL + chiR0/2| = 4.3e-11  |SR + a chiL0/2| = 5.6e-11  (|SL|=0.42 |SR|=0.36)
+p=240 (12 seeds): (V1-V0)/n = 0.09240 +- 0.00624 vs const 0.09566 | Gram dev s=0,.5,1: 0.083 0.082 0.110 | response dev: 0.004 0.003 0.004 | min block margin 0.300 (mu=0.30) | res 3e-15
+        drift E[Gamma_1-Gamma_0] (max entry, rel): 0.0147 +- 0.0249   drift E[chi_1-chi_0]: 0.0008 +- 0.0003

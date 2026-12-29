@@ -1,0 +1,26 @@
+/usr/lib/python3.14/site-packages/scipy/optimize/_optimize.py:2356: RuntimeWarning: invalid value encountered in scalar subtract
+  r = (xf - nfc) * (fx - ffulc)
+/usr/lib/python3.14/site-packages/scipy/optimize/_optimize.py:2357: RuntimeWarning: invalid value encountered in scalar subtract
+  q = (xf - fulc) * (fx - fnfc)
+/usr/lib/python3.14/site-packages/scipy/optimize/_optimize.py:2357: RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+# rem_hiercoupled.py alpha=2.0 gamma=1.0 beta0=0.0
+# limit x_q of prop:remclassq: 0.406472  (optimal radius r = 0.16522; window edge y* = 0.29289)
+# B0      sup_kappa inf_A P     argmax kappa
+ 0.00   0.398239            2.11282
+ 0.01   0.398242            2.11283
+ 0.02   0.398249            2.11288
+ 0.05   0.398302            2.11327
+ 0.10   0.398500            2.11490
+ 0.15   0.398842            2.11827
+ 0.20   0.399336            2.12411
+ 0.30   0.400792            2.14758
+ 0.40   0.402796            2.19849
+ 0.50   0.404993            2.30189
+ 0.60   0.406431            2.50836
+ 0.70   0.404978            2.93464
+ 0.80   0.396240            3.92741
+ 0.90   0.372640            7.19663
+# sup over the B0 grid: 0.406431 at B0 = 0.60
+# refined sup over B0 in [0.50, 0.70]: 0.406472 at B0 = 0.61646
+# difference sup-inf minus x_q: -8.99e-10

@@ -1,0 +1,8 @@
+# rem_coupled.py --limits alpha=2.0 gamma=0.1 beta=0.5
+first-moment value x_FM (V1/n)        0.88181
+  noncentral chi^2 cross-check        0.88181
+  optimal radius r*                   0.6943   window W = (0.2929, 1.7071)
+V0^0/n limit x_00 (radius frozen)     0.97032
+V0^1/n limit (Gordon)                 0.78125
+effective tilt a_eff (V0^a = x_FM)    0.3657
+trivial upper bound sqrt(1+beta^2)    1.11803

@@ -1,0 +1,22 @@
+# code/p5_cubeK.py: zero-temperature shared-cascade sup-inf for the hypercube, K levels on a common grid (2026-12-23).
+# Command per line: python3 p5_cubeK.py ALPHA K NGH  (optimise), or ... ALPHA K NGH eval B.. CHI KAPPA.. (inner min at given outer parameters).
+# Outer Nelder-Mead capped at maxfev=600*K (or MAXFEV); a run reporting that many evals stopped at the cap, so its value is a lower bound for the K-level sup.
+# K=1, K=2 reproduce results/p5_quad.log (1-step with root 0.4879219; 2-step 0.4882481 at NGH=45).
+#
+# Runs at NGH=30. WARNING: biased when a kappa is large (alpha=1: kappa~8.4; alpha=2, K=3: kappa_3~23); see the NGH checks below. Not used.
+alpha=1 K=2 NGH=30 sqrt(2S)=0.3200203  B=[0.     0.4822] chi=0.01671 kappa=[8.4068 8.4068]  A=[0.     0.1004 0.1004]  |grad_A|=1.4e-06  (1200 evals, 44s)
+alpha=1 K=3 NGH=30 sqrt(2S)=0.3201357  B=[0.     0.5038 1.    ] chi=0.01661 kappa=[8.4321 8.4369 8.4481]  A=[0.     0.0195 0.1015 0.1015]  |grad_A|=1.9e-06  (1800 evals, 2016s)
+alpha=2 K=2 NGH=30 sqrt(2S)=0.4882457  B=[0.1494 0.9606] chi=0.02073 kappa=[2.6149 5.0369]  A=[0.0132 0.2079 0.2384]  |grad_A|=6.0e-09  (320 evals, 11s)
+alpha=2 K=3 NGH=30 sqrt(2S)=0.4882988  B=[0.     0.7715 0.9954] chi=0.00230 kappa=[ 2.4571  2.9062 23.0735]  A=[0.0017 0.1198 0.2343 0.2384]  |grad_A|=4.1e-09  (1800 evals, 1793s)
+# NGH check of the NGH=30 alpha=2 K=3 optimum (value falls with NGH: quadrature artefact):
+alpha=2 K=3 NGH=30 eval sqrt(2P)=0.4882988
+alpha=2 K=3 NGH=45 eval sqrt(2P)=0.4882213
+alpha=2 K=3 NGH=60 eval sqrt(2P)=0.4881884
+# NGH checks of the K=1, K=2 optima (converged):
+alpha=1 K=1 NGH=40/80/140 eval sqrt(2P)=0.3201633 (B0=0, chi=0.01671, kappa=8.4068)
+alpha=2 K=1 NGH=40/80/140 eval sqrt(2P)=0.4879219 (B0=0.1823, chi=0.05108, kappa=2.7432)
+alpha=2 K=2 NGH=30/45/60/80/100/140 eval sqrt(2P)=0.4882457/0.4882479/0.4882478/0.4882478/0.4882478/0.4882478 (B=[0.1494,0.9606], chi=0.02073, kappa=[2.6149,5.0369])
+# Accurate K=3 run: NGH=60, MAXFEV=400, started from the K=2 optimum embedded with kappa_1=kappa_2 (value 0.4882478 at the start):
+alpha=2 K=3 NGH=60 sqrt(2S)=0.4882522  B=[0.1412 0.6175 0.9697] chi=0.01739 kappa=[2.5424 2.6684 5.7348]  A=[0.0126 0.0783 0.2144 0.2387]  |grad_A|=1.2e-08  (400 evals, 3230s)
+# NGH check of that optimum:
+alpha=2 K=3 NGH=60/80/100 eval sqrt(2P)=0.4882522/0.4882522/0.4882522

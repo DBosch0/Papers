@@ -1,0 +1,7 @@
+# cui_candidates.py lam=0.01 sig=0.5 om=0.3 N=400000: explicit upper bounds (per-sample objective incl. ridge), MC s.e. in brackets
+alpha= 0.50  pos 0.00352 [8.7e-06] (b=0.247)  sem 0.00438 [8.7e-06] (a=0.257)  mixed 0.00352 (a=0.002, b=0.247)
+alpha= 1.00  pos 0.00319 [8.4e-06] (b=0.268)  sem 0.00328 [1.9e-06] (a=0.617)  mixed 0.00319 (a=0.005, b=0.268)
+alpha= 1.50  pos 0.00307 [8.2e-06] (b=0.275)  sem 0.00254 [7.5e-07] (a=0.711)  mixed 0.00254 (a=0.711, b=0.001)
+alpha= 2.00  pos 0.00300 [8.2e-06] (b=0.279)  sem 0.00209 [3.5e-07] (a=0.758)  mixed 0.00209 (a=0.758, b=0.000)
+alpha= 3.00  pos 0.00294 [8.1e-06] (b=0.282)  sem 0.00158 [1.1e-07] (a=0.807)  mixed 0.00158 (a=0.807, b=0.000)
+alpha= 4.00  pos 0.00291 [8.1e-06] (b=0.284)  sem 0.00130 [1.2e-07] (a=0.833)  mixed 0.00130 (a=0.833, b=0.000)

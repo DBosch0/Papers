@@ -1,0 +1,64 @@
+# rem_cubesm.py (code/rem_cubesm.py): restricted second moment for the hypercube, prop:cubesm
+(1) checks
+    bivariate log-cdf vs adaptive quadrature, 300 random cases: max abs error 2.05e-12
+    1-d reduction t=0.5: K(second threshold 40) = 0.7176488668, c(t) = 0.7176488668
+    1-d reduction t=1.0: K(second threshold 40) = 0.2440330190, c(t) = 0.2440330190
+    1-d reduction t=2.0: K(second threshold 40) = 0.0247421973, c(t) = 0.0247421973
+    q->0 factorisation (alpha=1.3, x=0.388, theta/alpha=0.93): F2(1e-6) = 1.3802915093, 2 F1 = 1.3802915093
+    Gram minimisation q=0.85: SLSQP 0.953858 at (U,W,C)=[0.1099 0.0406 0.    ], 60x40x5 grid min 0.953898
+    Gram minimisation q=0.92: SLSQP 0.856226 at (U,W,C)=[ 0.1244  0.0262 -0.    ], 60x40x5 grid min 0.857028
+(2) plain count (rem:secmomfail(b)): sqrt s_gamma, near-pair threshold, sqrt of MP edge; plain bound = max of the last two
+    alpha=1.0: 0.31911 0.32772 0.00000  plain bound 0.32772
+    alpha=1.3: 0.38294 0.40466 0.35063  plain bound 0.40466
+    alpha=2.0: 0.48162 0.53907 0.54120  plain bound 0.54120
+    alpha=4.0: 0.61694 0.69292 0.70711  plain bound 0.70711
+(3) restricted count: theta/alpha, restricted first-moment threshold, smallest x with the condition on the q-grid,
+    binding (min_q E2/q^2, q) at that x
+    alpha=1.0 theta/alpha=0.94: FM 0.32076  x* 0.32077  (np.float64(0.00028104535665906893), np.float64(0.999998))
+    alpha=1.0 theta/alpha=0.95: FM 0.32060  x* 0.32061  (np.float64(0.0002033776174683111), np.float64(0.999998))
+    alpha=1.0 theta/alpha=0.96: FM 0.32046  x* 0.32047  (np.float64(0.00013964840487290539), np.float64(0.999998))
+    alpha=1.0 theta/alpha=0.97: FM 0.32033  x* 0.32041  (np.float64(3.847234955989801e-06), np.float64(0.98))
+    alpha=1.0 theta/alpha=0.98: FM 0.32022  x* 0.32063  (np.float64(1.0357814634216569e-05), np.float64(0.98))
+    alpha=1.3 theta/alpha=0.89: FM 0.38851  x* 0.38852  (np.float64(0.0008551191847468692), np.float64(0.999998))
+    alpha=1.3 theta/alpha=0.9: FM 0.38804  x* 0.38805  (np.float64(0.0007126022672823993), np.float64(0.999998))
+    alpha=1.3 theta/alpha=0.91: FM 0.38760  x* 0.38761  (np.float64(0.0005831946342263013), np.float64(0.999998))
+    alpha=1.3 theta/alpha=0.92: FM 0.38721  x* 0.38728  (np.float64(1.9249515750101724e-06), np.float64(0.8719999999999999))
+    alpha=1.3 theta/alpha=0.93: FM 0.38684  x* 0.38790  (np.float64(9.813203587398004e-06), np.float64(0.8719999999999999))
+    alpha=2.0 theta/alpha=0.83: FM 0.50113  x* 0.50114  (np.float64(0.0020165848642086466), np.float64(0.999998))
+    alpha=2.0 theta/alpha=0.84: FM 0.49938  x* 0.49939  (np.float64(0.0018002512550157265), np.float64(0.999998))
+    alpha=2.0 theta/alpha=0.845: FM 0.49857  x* 0.49920  (np.float64(4.711053769312912e-06), np.float64(0.01))
+    alpha=2.0 theta/alpha=0.85: FM 0.49781  x* 0.49987  (np.float64(6.632034921238983e-06), np.float64(0.01))
+    alpha=2.0 theta/alpha=0.86: FM 0.49640  x* 0.50119  (np.float64(1.4682499660523263e-06), np.float64(0.01))
+    alpha=4.0 theta/alpha=0.85: FM 0.64928  x* 0.64929  (np.float64(0.0019760768417021153), np.float64(0.999998))
+    alpha=4.0 theta/alpha=0.86: FM 0.64542  x* 0.64577  (np.float64(1.7130001861431765e-05), np.float64(0.01))
+    alpha=4.0 theta/alpha=0.87: FM 0.64223  x* 0.64748  (np.float64(1.1804779376234364e-06), np.float64(0.01))
+    alpha=4.0 theta/alpha=0.88: FM 0.63953  x* 0.64917  (np.float64(9.258136479672885e-06), np.float64(0.01))
+    alpha=4.0 theta/alpha=0.89: FM 0.63720  x* 0.65083  (np.float64(4.36769509448709e-06), np.float64(0.01))
+(4) dense check at the best point (q on 0.002..0.998, 250 points, and 40 points with d=(1-q)/2 in [1e-6,1e-3]; x = x* + 1e-5),
+    then the Gram minimisation at the three q with the smallest E2, against a grid (U: 60, W/d: 40, C/sqrt(UW): 7)
+    dense grid: min converged starts 6/6, min slack -4.65e-13
+    alpha=1.0: theta/alpha=0.97  upper bound sqrt(s) = 0.32042  log2-F1 = 2.24e-04  min_q E2/q^2 = +2.116e-05 at q=0.982000
+        q=0.002000: E2=+3.992e-07  SLSQP F2=1.385845  grid F2=1.416022 feasible=6/6 slack=-4.16e-17
+        q=0.006000: E2=+3.593e-06  SLSQP F2=1.385832  grid F2=1.417774 feasible=6/6 slack=-1.96e-14
+        q=0.010000: E2=+9.980e-06  SLSQP F2=1.385806  grid F2=1.419520 feasible=6/6 slack=-3.54e-14
+        q=0.982000: E2=+2.040e-05  SLSQP F2=0.744074  grid F2=0.749511 feasible=6/6 slack=-1.39e-17
+        q=0.999998: E2=+2.875e-04  SLSQP F2=0.693002  grid F2=0.700627 feasible=6/6 slack=-1.39e-17
+    dense grid: min converged starts 6/6, min slack -3.75e-14
+    alpha=1.3: theta/alpha=0.92  upper bound sqrt(s) = 0.38729  log2-F1 = 2.15e-04  min_q E2/q^2 = +1.980e-05 at q=0.878000
+        q=0.002000: E2=+1.661e-07  SLSQP F2=1.385863  grid F2=1.403943 feasible=6/6 slack=-3.33e-16
+        q=0.006000: E2=+1.495e-06  SLSQP F2=1.385848  grid F2=1.405892 feasible=6/6 slack=-2.78e-17
+        q=0.010000: E2=+4.153e-06  SLSQP F2=1.385819  grid F2=1.407835 feasible=6/6 slack=-5.00e-15
+        q=0.878000: E2=+1.526e-05  SLSQP F2=0.922443  grid F2=0.932391 feasible=6/6 slack=0.00e+00
+        q=0.999998: E2=+6.566e-04  SLSQP F2=0.693389  grid F2=0.702140 feasible=6/6 slack=-2.78e-17
+    dense grid: min converged starts 6/6, min slack -5.31e-14
+    alpha=2.0: theta/alpha=0.845  upper bound sqrt(s) = 0.49921  log2-F1 = 1.42e-03  min_q E2/q^2 = +2.556e-05 at q=0.002000
+        q=0.002000: E2=+1.022e-10  SLSQP F2=1.383451  grid F2=1.397348 feasible=6/6 slack=-8.33e-17
+        q=0.006000: E2=+9.323e-10  SLSQP F2=1.383435  grid F2=1.399652 feasible=6/6 slack=2.78e-17
+        q=0.010000: E2=+2.657e-09  SLSQP F2=1.383403  grid F2=1.401950 feasible=6/6 slack=-5.08e-15
+        q=0.999998: E2=+3.091e-03  SLSQP F2=0.693412  grid F2=0.703265 feasible=6/6 slack=0.00e+00
+    dense grid: min converged starts 6/6, min slack -4.16e-15
+    alpha=4.0: theta/alpha=0.86  upper bound sqrt(s) = 0.64578  log2-F1 = 7.61e-04  min_q E2/q^2 = +4.532e-05 at q=0.002000
+        q=0.002000: E2=+1.813e-10  SLSQP F2=1.384770  grid F2=1.403336 feasible=6/6 slack=-3.33e-16
+        q=0.006000: E2=+1.746e-09  SLSQP F2=1.384754  grid F2=1.406363 feasible=6/6 slack=-5.55e-17
+        q=0.010000: E2=+5.487e-09  SLSQP F2=1.384722  grid F2=1.409398 feasible=6/6 slack=-1.11e-16
+        q=0.999998: E2=+2.483e-03  SLSQP F2=0.694123  grid F2=0.707254 feasible=6/6 slack=0.00e+00

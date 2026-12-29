@@ -1,0 +1,145 @@
+# cui_ampub.py lam=0.01 sig=0.5 om=0.3; pilot N=2e4 (seed 21), adaptive GAMP schedule, T<=20, beta in [700, 1000, 1500, 2000], overlap offsets [-0.04, 0.0, 0.04] around the branch optimum, GH 24x24 for the Gibbs mean;
+# eval: frozen schedule and T from the best pilot, N=1e5, 5 independent replicates (seeds 1000+r) of the whole recursion; U_amp = mean, s.e. = std/sqrt(R); plus one replicate with GH 40x40 (quadrature check)
+pilot alpha=0.50 pos x=0.180 beta=  700 | best t= 8 risk 2.38084e-3 | last 2.38093e-3
+pilot alpha=0.75 pos x=0.239 beta=  700 | best t= 8 risk 2.19516e-3 | last 2.19522e-3
+pilot alpha=0.50 pos x=0.180 beta= 1500 | best t=19 risk 2.30578e-3 | last 2.30617e-3
+pilot alpha=0.50 pos x=0.260 beta= 1500 | best t=16 risk 2.30731e-3 | last 2.30734e-3
+pilot alpha=0.50 pos x=0.220 beta= 1000 | best t= 8 risk 2.28040e-3 | last 2.28046e-3
+pilot alpha=0.75 pos x=0.279 beta= 2000 | best t=17 risk 2.19543e-3 | last 2.19548e-3
+pilot alpha=0.75 pos x=0.199 beta= 2000 | best t=15 risk 2.21852e-3 | last 2.22564e-3
+pilot alpha=0.50 pos x=0.220 beta= 2000 | best t=19 risk 2.25151e-3 | last 2.25190e-3
+pilot alpha=1.00 pos x=0.247 beta=  700 | best t=16 risk 2.15685e-3 | last 2.15686e-3
+pilot alpha=1.00 pos x=0.207 beta=  700 | best t=16 risk 2.21859e-3 | last 2.21887e-3
+pilot alpha=0.75 pos x=0.239 beta= 2000 | best t=16 risk 2.14953e-3 | last 2.14967e-3
+pilot alpha=0.50 pos x=0.220 beta=  700 | best t=17 risk 2.31395e-3 | last 2.31395e-3
+pilot alpha=0.75 pos x=0.199 beta=  700 | best t=16 risk 2.25757e-3 | last 2.25765e-3
+pilot alpha=0.50 pos x=0.260 beta= 1000 | best t=16 risk 2.32212e-3 | last 2.32212e-3
+pilot alpha=0.75 pos x=0.199 beta= 1000 | best t=16 risk 2.22187e-3 | last 2.22201e-3
+pilot alpha=0.75 pos x=0.199 beta= 1500 | best t=20 risk 2.21105e-3 | last 2.21105e-3
+pilot alpha=0.75 pos x=0.279 beta=  700 | best t=17 risk 2.22889e-3 | last 2.22889e-3
+pilot alpha=0.75 pos x=0.239 beta= 1000 | best t=17 risk 2.17050e-3 | last 2.17051e-3
+pilot alpha=0.50 pos x=0.260 beta= 2000 | best t=16 risk 2.30127e-3 | last 2.30131e-3
+pilot alpha=0.50 pos x=0.180 beta= 2000 | best t=16 risk 2.30249e-3 | last 2.30264e-3
+pilot alpha=0.50 pos x=0.180 beta= 1000 | best t=16 risk 2.33482e-3 | last 2.33493e-3
+pilot alpha=0.75 pos x=0.239 beta= 1500 | best t=17 risk 2.15558e-3 | last 2.15565e-3
+pilot alpha=0.50 pos x=0.260 beta=  700 | best t= 8 risk 2.34610e-3 | last 2.34612e-3
+pilot alpha=0.50 pos x=0.220 beta= 1500 | best t=17 risk 2.26050e-3 | last 2.26057e-3
+pilot alpha=0.75 pos x=0.279 beta= 1500 | best t=16 risk 2.19963e-3 | last 2.19973e-3
+pilot alpha=0.75 pos x=0.279 beta= 1000 | best t=17 risk 2.21117e-3 | last 2.21118e-3
+pilot alpha=1.25 pos x=0.250 beta=  700 | best t=16 risk 2.15407e-3 | last 2.15409e-3
+pilot alpha=1.00 pos x=0.207 beta= 1000 | best t=20 risk 2.19253e-3 | last 2.19253e-3
+pilot alpha=1.25 pos x=0.210 beta=  700 | best t=20 risk 2.21595e-3 | last 2.21595e-3
+pilot alpha=1.00 pos x=0.287 beta=  700 | best t=19 risk 2.19055e-3 | last 2.19055e-3
+pilot alpha=1.00 pos x=0.247 beta= 1000 | best t=16 risk 2.13724e-3 | last 2.13728e-3
+pilot alpha=1.25 pos x=0.290 beta= 1500 | best t=19 risk 2.16942e-3 | last 2.16943e-3
+pilot alpha=1.25 pos x=0.290 beta=  700 | best t=20 risk 2.18560e-3 | last 2.18560e-3
+pilot alpha=1.00 pos x=0.247 beta= 1500 | best t=17 risk 2.12587e-3 | last 2.12589e-3
+pilot alpha=1.00 pos x=0.207 beta= 2000 | best t=11 risk 2.22704e-3 | last 2.23296e-3
+pilot alpha=1.25 pos x=0.210 beta= 2000 | best t=11 risk 2.27066e-3 | last 2.27325e-3
+pilot alpha=1.00 pos x=0.247 beta= 2000 | best t=17 risk 2.12166e-3 | last 2.12167e-3
+pilot alpha=1.00 pos x=0.207 beta= 1500 | best t=16 risk 2.20223e-3 | last 2.20750e-3
+pilot alpha=1.25 pos x=0.210 beta= 1000 | best t=16 risk 2.20534e-3 | last 2.20626e-3
+pilot alpha=1.25 pos x=0.210 beta= 1500 | best t=11 risk 2.24425e-3 | last 2.24643e-3
+pilot alpha=1.25 pos x=0.250 beta= 1000 | best t=16 risk 2.13858e-3 | last 2.13860e-3
+pilot alpha=1.25 sem x=0.445 beta=  700 | best t= 6 risk 2.21664e-3 | last 2.21671e-3
+pilot alpha=1.00 pos x=0.287 beta= 1500 | best t=17 risk 2.16866e-3 | last 2.16867e-3
+pilot alpha=1.25 pos x=0.250 beta= 1500 | best t=19 risk 2.12980e-3 | last 2.12982e-3
+pilot alpha=1.25 pos x=0.290 beta= 2000 | best t=19 risk 2.16714e-3 | last 2.16714e-3
+pilot alpha=1.25 pos x=0.290 beta= 1000 | best t=20 risk 2.17543e-3 | last 2.17543e-3
+pilot alpha=1.25 sem x=0.485 beta=  700 | best t= 6 risk 2.20834e-3 | last 2.20837e-3
+pilot alpha=1.25 pos x=0.250 beta= 2000 | best t=19 risk 2.12628e-3 | last 2.12640e-3
+pilot alpha=1.00 pos x=0.287 beta= 2000 | best t=17 risk 2.16555e-3 | last 2.16559e-3
+pilot alpha=1.00 pos x=0.287 beta= 1000 | best t=17 risk 2.17666e-3 | last 2.17667e-3
+pilot alpha=1.25 sem x=0.445 beta= 1000 | best t= 6 risk 2.19787e-3 | last 2.19790e-3
+pilot alpha=1.25 sem x=0.525 beta=  700 | best t= 6 risk 2.21907e-3 | last 2.21908e-3
+pilot alpha=1.25 sem x=0.485 beta= 2000 | best t= 8 risk 2.17907e-3 | last 2.17909e-3
+pilot alpha=1.25 sem x=0.485 beta= 1000 | best t= 6 risk 2.19252e-3 | last 2.19253e-3
+pilot alpha=1.25 sem x=0.485 beta= 1500 | best t= 7 risk 2.18285e-3 | last 2.18286e-3
+pilot alpha=1.25 sem x=0.525 beta= 1500 | best t= 7 risk 2.19717e-3 | last 2.19718e-3
+pilot alpha=1.50 sem x=0.554 beta=  700 | best t= 7 risk 2.05903e-3 | last 2.05904e-3
+pilot alpha=1.25 sem x=0.525 beta= 1000 | best t= 7 risk 2.20539e-3 | last 2.20540e-3
+pilot alpha=1.50 sem x=0.594 beta= 1000 | best t= 7 risk 2.06427e-3 | last 2.06428e-3
+pilot alpha=1.25 sem x=0.445 beta= 1500 | best t= 8 risk 2.18605e-3 | last 2.18607e-3
+pilot alpha=1.50 sem x=0.514 beta= 1000 | best t= 7 risk 2.05064e-3 | last 2.05066e-3
+pilot alpha=1.50 sem x=0.514 beta=  700 | best t= 7 risk 2.06355e-3 | last 2.06357e-3
+pilot alpha=1.25 sem x=0.525 beta= 2000 | best t= 7 risk 2.19401e-3 | last 2.19402e-3
+pilot alpha=1.50 sem x=0.594 beta= 2000 | best t= 8 risk 2.05643e-3 | last 2.05644e-3
+pilot alpha=1.50 sem x=0.594 beta=  700 | best t= 7 risk 2.07389e-3 | last 2.07390e-3
+pilot alpha=1.25 sem x=0.445 beta= 2000 | best t= 8 risk 2.18122e-3 | last 2.18129e-3
+pilot alpha=1.50 sem x=0.514 beta= 2000 | best t= 8 risk 2.03986e-3 | last 2.03988e-3
+pilot alpha=1.50 sem x=0.554 beta= 1000 | best t= 7 risk 2.04794e-3 | last 2.04795e-3
+pilot alpha=1.50 sem x=0.594 beta= 1500 | best t= 8 risk 2.05858e-3 | last 2.05859e-3
+pilot alpha=1.50 sem x=0.514 beta= 1500 | best t= 7 risk 2.04285e-3 | last 2.04287e-3
+pilot alpha=1.75 sem x=0.646 beta=  700 | best t= 7 risk 1.94302e-3 | last 1.94303e-3
+pilot alpha=1.50 sem x=0.554 beta= 1500 | best t= 7 risk 2.04132e-3 | last 2.04134e-3
+pilot alpha=1.75 sem x=0.606 beta=  700 | best t= 7 risk 1.92695e-3 | last 1.92696e-3
+pilot alpha=1.75 sem x=0.646 beta= 1000 | best t= 8 risk 1.93595e-3 | last 1.93596e-3
+pilot alpha=1.75 sem x=0.606 beta= 1000 | best t= 8 risk 1.91879e-3 | last 1.91880e-3
+pilot alpha=1.75 sem x=0.566 beta= 1000 | best t= 7 risk 1.92117e-3 | last 1.92119e-3
+pilot alpha=1.50 sem x=0.554 beta= 2000 | best t= 8 risk 2.03880e-3 | last 2.03882e-3
+pilot alpha=1.75 sem x=0.566 beta=  700 | best t= 7 risk 1.93069e-3 | last 1.93070e-3
+pilot alpha=1.75 sem x=0.566 beta= 1500 | best t= 8 risk 1.91552e-3 | last 1.91554e-3
+pilot alpha=1.75 sem x=0.606 beta= 1500 | best t= 8 risk 1.91397e-3 | last 1.91399e-3
+pilot alpha=1.75 sem x=0.646 beta= 1500 | best t= 8 risk 1.93182e-3 | last 1.93183e-3
+pilot alpha=2.00 sem x=0.607 beta= 1000 | best t= 8 risk 1.80655e-3 | last 1.80657e-3
+pilot alpha=1.75 sem x=0.606 beta= 2000 | best t= 8 risk 1.91215e-3 | last 1.91217e-3
+pilot alpha=2.00 sem x=0.607 beta= 1500 | best t= 8 risk 1.80229e-3 | last 1.80230e-3
+pilot alpha=2.00 sem x=0.687 beta=  700 | best t= 8 risk 1.82620e-3 | last 1.82621e-3
+pilot alpha=2.00 sem x=0.647 beta=  700 | best t= 8 risk 1.80980e-3 | last 1.80981e-3
+pilot alpha=2.00 sem x=0.687 beta= 1000 | best t= 8 risk 1.82087e-3 | last 1.82088e-3
+pilot alpha=2.00 sem x=0.647 beta= 1500 | best t= 8 risk 1.79999e-3 | last 1.80001e-3
+pilot alpha=2.00 sem x=0.687 beta= 1500 | best t= 8 risk 1.81778e-3 | last 1.81779e-3
+pilot alpha=2.00 sem x=0.647 beta= 2000 | best t= 8 risk 1.79864e-3 | last 1.79865e-3
+pilot alpha=1.75 sem x=0.566 beta= 2000 | best t= 8 risk 1.91337e-3 | last 1.91339e-3
+pilot alpha=2.00 sem x=0.647 beta= 1000 | best t= 8 risk 1.80361e-3 | last 1.80362e-3
+pilot alpha=2.00 sem x=0.607 beta= 2000 | best t= 8 risk 1.80068e-3 | last 1.80070e-3
+pilot alpha=2.50 sem x=0.707 beta=  700 | best t= 8 risk 1.61347e-3 | last 1.61348e-3
+pilot alpha=2.00 sem x=0.607 beta=  700 | best t= 7 risk 1.81379e-3 | last 1.81381e-3
+pilot alpha=1.75 sem x=0.646 beta= 2000 | best t= 8 risk 1.93027e-3 | last 1.93028e-3
+pilot alpha=2.50 sem x=0.707 beta= 1000 | best t= 8 risk 1.60971e-3 | last 1.60972e-3
+pilot alpha=2.50 sem x=0.667 beta=  700 | best t= 8 risk 1.61885e-3 | last 1.61886e-3
+pilot alpha=2.50 sem x=0.667 beta= 1500 | best t= 8 risk 1.61178e-3 | last 1.61180e-3
+pilot alpha=2.50 sem x=0.707 beta= 1500 | best t= 8 risk 1.60753e-3 | last 1.60754e-3
+pilot alpha=2.50 sem x=0.747 beta=  700 | best t= 8 risk 1.62996e-3 | last 1.62997e-3
+pilot alpha=2.00 sem x=0.687 beta= 2000 | best t= 8 risk 1.81663e-3 | last 1.81664e-3
+pilot alpha=2.50 sem x=0.667 beta= 1000 | best t= 8 risk 1.61438e-3 | last 1.61440e-3
+pilot alpha=2.50 sem x=0.747 beta= 1000 | best t= 8 risk 1.62678e-3 | last 1.62678e-3
+pilot alpha=2.50 sem x=0.747 beta= 1500 | best t= 8 risk 1.62494e-3 | last 1.62495e-3
+pilot alpha=2.50 sem x=0.667 beta= 2000 | best t= 8 risk 1.61081e-3 | last 1.61083e-3
+pilot alpha=3.00 sem x=0.747 beta=  700 | best t= 8 risk 1.45776e-3 | last 1.45777e-3
+pilot alpha=2.50 sem x=0.707 beta= 2000 | best t= 8 risk 1.60672e-3 | last 1.60673e-3
+pilot alpha=2.50 sem x=0.747 beta= 2000 | best t= 8 risk 1.62426e-3 | last 1.62427e-3
+pilot alpha=3.00 sem x=0.787 beta=  700 | best t= 8 risk 1.47379e-3 | last 1.47380e-3
+pilot alpha=3.00 sem x=0.747 beta= 1500 | best t= 8 risk 1.45392e-3 | last 1.45393e-3
+pilot alpha=3.00 sem x=0.707 beta= 1000 | best t= 8 risk 1.46219e-3 | last 1.46220e-3
+pilot alpha=3.00 sem x=0.747 beta= 1000 | best t= 8 risk 1.45533e-3 | last 1.45533e-3
+pilot alpha=4.00 sem x=0.757 beta=  700 | best t= 8 risk 1.24165e-3 | last 1.24166e-3
+pilot alpha=3.00 sem x=0.787 beta= 1500 | best t= 8 risk 1.47060e-3 | last 1.47061e-3
+pilot alpha=3.00 sem x=0.707 beta= 1500 | best t= 8 risk 1.46049e-3 | last 1.46050e-3
+pilot alpha=3.00 sem x=0.707 beta=  700 | best t= 8 risk 1.46513e-3 | last 1.46514e-3
+pilot alpha=3.00 sem x=0.787 beta= 1000 | best t= 8 risk 1.47177e-3 | last 1.47177e-3
+pilot alpha=4.00 sem x=0.757 beta= 1000 | best t= 8 risk 1.24021e-3 | last 1.24022e-3
+pilot alpha=3.00 sem x=0.747 beta= 2000 | best t= 8 risk 1.45340e-3 | last 1.45341e-3
+pilot alpha=4.00 sem x=0.837 beta=  700 | best t= 8 risk 1.24783e-3 | last 1.24784e-3
+pilot alpha=3.00 sem x=0.707 beta= 2000 | best t= 8 risk 1.45985e-3 | last 1.45987e-3
+pilot alpha=4.00 sem x=0.797 beta=  700 | best t= 8 risk 1.23158e-3 | last 1.23159e-3
+pilot alpha=4.00 sem x=0.797 beta= 1000 | best t= 8 risk 1.23043e-3 | last 1.23044e-3
+pilot alpha=3.00 sem x=0.787 beta= 2000 | best t= 8 risk 1.47018e-3 | last 1.47018e-3
+pilot alpha=4.00 sem x=0.757 beta= 2000 | best t= 8 risk 1.23907e-3 | last 1.23908e-3
+pilot alpha=4.00 sem x=0.757 beta= 1500 | best t= 8 risk 1.23938e-3 | last 1.23939e-3
+pilot alpha=4.00 sem x=0.797 beta= 1500 | best t= 8 risk 1.22977e-3 | last 1.22977e-3
+pilot alpha=4.00 sem x=0.837 beta= 1500 | best t= 7 risk 1.24638e-3 | last 1.24638e-3
+pilot alpha=4.00 sem x=0.837 beta= 1000 | best t= 7 risk 1.24691e-3 | last 1.24691e-3
+pilot alpha=4.00 sem x=0.797 beta= 2000 | best t= 8 risk 1.22952e-3 | last 1.22953e-3
+pilot alpha=4.00 sem x=0.837 beta= 2000 | best t= 7 risk 1.24618e-3 | last 1.24619e-3
+alpha=0.50 pos | U_amp 0.002300 (2.3e-06) | x=0.220 beta=2000 T=19 Qw=0.0167 | GH40 rep0 0.002300 vs GH24 rep0 0.002300
+alpha=0.75 pos | U_amp 0.002205 (3.2e-06) | x=0.239 beta=2000 T=16 Qw=0.0217 | GH40 rep0 0.002207 vs GH24 rep0 0.002207
+alpha=1.00 pos | U_amp 0.002184 (3.7e-06) | x=0.247 beta=2000 T=17 Qw=0.0255 | GH40 rep0 0.002172 vs GH24 rep0 0.002172
+alpha=1.25 pos | U_amp 0.002203 (4.6e-06) | x=0.250 beta=2000 T=19 Qw=0.0284 | GH40 rep0 0.002206 vs GH24 rep0 0.002206
+alpha=1.25 sem | U_amp 0.002182 (2.1e-06) | x=0.485 beta=2000 T=8 Qw=0.0214 | GH40 rep0 0.002183 vs GH24 rep0 0.002183
+alpha=1.50 sem | U_amp 0.002040 (1.8e-06) | x=0.554 beta=2000 T=8 Qw=0.0176 | GH40 rep0 0.002040 vs GH24 rep0 0.002040
+alpha=1.75 sem | U_amp 0.001912 (1.6e-06) | x=0.606 beta=2000 T=8 Qw=0.0145 | GH40 rep0 0.001912 vs GH24 rep0 0.001912
+alpha=2.00 sem | U_amp 0.001798 (1.4e-06) | x=0.647 beta=2000 T=8 Qw=0.0119 | GH40 rep0 0.001798 vs GH24 rep0 0.001798
+alpha=2.50 sem | U_amp 0.001606 (1.1e-06) | x=0.707 beta=2000 T=8 Qw=0.0082 | GH40 rep0 0.001605 vs GH24 rep0 0.001605
+alpha=3.00 sem | U_amp 0.001452 (8.5e-07) | x=0.747 beta=2000 T=8 Qw=0.0058 | GH40 rep0 0.001452 vs GH24 rep0 0.001452
+alpha=4.00 sem | U_amp 0.001229 (6.1e-07) | x=0.797 beta=2000 T=8 Qw=0.0033 | GH40 rep0 0.001228 vs GH24 rep0 0.001228

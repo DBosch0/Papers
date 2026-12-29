@@ -1,0 +1,8 @@
+k=1 set 0: p=10 n=20 |I_L|=12 |I_R|=10: rank 120 of 120, smallest singular value 2.175e-01 -> hypothesis holds
+k=1 set 0: E V1 - E V0 = 2.713 +- 0.016 | crossing formula: h=0.4: 2.525537+-0.031453 ratio=0.930912 paired_se=0.013050  h=0.2: 2.652964+-0.047502 ratio=0.977881 paired_se=0.018598  h=0.1: 2.670465+-0.068724 ratio=0.984332 paired_se=0.026114
+k=1 set 1: p=10 n=20 |I_L|=12 |I_R|=10: rank 120 of 120, smallest singular value 7.037e-02 -> hypothesis holds
+k=1 set 1: E V1 - E V0 = 2.396 +- 0.017 | crossing formula: h=0.4: 2.164619+-0.027582 ratio=0.903553 paired_se=0.013346  h=0.2: 2.279600+-0.041686 ratio=0.951548 paired_se=0.018796  h=0.1: 2.362445+-0.061351 ratio=0.986129 paired_se=0.026654
+k=2 set 0: p=10 n=20 |I_L|=12 |I_R|=10: rank 120 of 120, smallest singular value 4.286e-01 -> hypothesis holds
+k=2 set 0: E V1 - E V0 = 3.675 +- 0.026 | crossing formula: h=0.4: 3.475218+-0.054777 ratio=0.945520 paired_se=0.016413  h=0.2: 3.524697+-0.079775 ratio=0.958982 paired_se=0.022804  h=0.1: 3.669616+-0.116547 ratio=0.998410 paired_se=0.032582
+k=2 set 1: p=10 n=20 |I_L|=12 |I_R|=10: rank 120 of 120, smallest singular value 6.597e-01 -> hypothesis holds
+k=2 set 1: E V1 - E V0 = 4.531 +- 0.029 | crossing formula: h=0.4: 4.379436+-0.073212 ratio=0.966472 paired_se=0.017372  h=0.2: 4.468522+-0.107202 ratio=0.986132 paired_se=0.024549  h=0.1: 4.412544+-0.150944 ratio=0.973779 paired_se=0.033918

@@ -1,0 +1,6 @@
+# Output of: python rem_cubepsh.py sq 2   (code/rem_cubepsh.py; shared-X functional P^sh_1 with a root for the hypercube, alpha=2)
+# columns: loss alpha B0 value=sup_kappa inf_(A0,tau) lim P^sh_1/n, maximising kappa, minimising (sqrt A0, tau)
+sq 2.0 B0 0.0 sup_k inf_A 0.48162324797140044 kappa 1.5946884316069996 A [-1.51445669e-04  5.57477005e+00]
+sq 2.0 B0 0.2 sup_k inf_A 0.4820834218325448 kappa 1.612784830356905 A [  0.2425678  130.07080144]
+sq 2.0 B0 0.4 sup_k inf_A 0.48264214594800314 kappa 1.7095119717625358 A [  0.42016353 257.90821694]
+sq 2.0 B0 0.6 sup_k inf_A 0.4803209620660809 kappa 2.0387097905792353 A [  0.62044989 188.32460182]

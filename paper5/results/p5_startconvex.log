@@ -1,0 +1,18 @@
+(a) convex function of the type, single strip
+ phi=(<c,nu>-c0)_+, c=(-1.52,1.05,2.02), c0=-0.55: a=-0.567, nu=[0.688 0.191 0.121], d=[-0.042 -0.458  0.5  ], q=0.5
+   grid 24001 pts on [-12.0,12.0]: second differences at t=0.01,0.03,0.06: -5.5110e-02, -5.4944e-02, -5.5387e-02
+   grid 96001 pts on [-14.0,14.0]: second differences at t=0.01,0.03,0.06: -5.4844e-02, -5.4932e-02, -5.5388e-02
+(b) convex functions of the magnetization, single strip
+ phi=|m-c0|, c0=-0.52: a=0.028, nu=[0.685 0.043 0.272], d=[ 0.136 -0.5    0.364], q=2.0
+   grid 24001 pts on [-12.0,12.0]: second differences at t=0.01,0.03,0.06: -6.1516e-02, -6.1167e-02, -6.1019e-02
+   grid 96001 pts on [-14.0,14.0]: second differences at t=0.01,0.03,0.06: -6.1088e-02, -6.1058e-02, -6.1010e-02
+ phi=sqrt(0.01+(m-c0)^2), c0=-0.52: a=0.028, nu=[0.685 0.043 0.272], d=[ 0.136 -0.5    0.364], q=2.0
+   grid 24001 pts on [-12.0,12.0]: second differences at t=0.01,0.03,0.06: -4.9833e-02, -4.9826e-02, -4.9781e-02
+   grid 96001 pts on [-14.0,14.0]: second differences at t=0.01,0.03,0.06: -4.9842e-02, -4.9824e-02, -4.9782e-02
+(c) U_0 = level-0 overlap at two heights q=(1.14,2.09), a=0.187, nu=(0.399,0.117,0.484)
+   80 nodes, U_0 along transverse d=(0.25,-0.5,0.25): t=0.01,0.02,0.04: -4.5788e-03, -4.5780e-03, -4.5748e-03
+   80 nodes, U_0 along motion b=[-0.5    0.005  0.495]: t=0.01,0.02,0.04: 9.7905e-01, 9.7908e-01, 9.7923e-01
+   140 nodes, U_0 along transverse d=(0.25,-0.5,0.25): t=0.01,0.02,0.04: -4.5787e-03, -4.5779e-03, -4.5734e-03
+   140 nodes, U_0 along motion b=[-0.5    0.005  0.495]: t=0.01,0.02,0.04: 9.7904e-01, 9.7908e-01, 9.7923e-01
+(d) control: phi=m^2, single strip, random scan (24001-pt grid, t in {0.02,0.05})
+   122 points: min second difference 4.8532e-03

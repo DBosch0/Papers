@@ -1,0 +1,124 @@
+# cui_localise.py lam=0.01: restricted infima of e over the complement of a box around the branch optimum (fine sets: cui_regions_M.npz seed 13, cui_localise_M.npz seed 14, N=1e5 each; rest: N=4000 grid of cui_offbranch.py shifted down by the largest grid-fine offset); Ubar = min(U_lin, U_amp) from the logs; margin in units of sqrt(se_region^2 + se_Ubar^2).
+# a region is excluded (no near-minimiser) if its margin is >= 3 s.e.; d* = smallest tried d for which both overlap regions are excluded.
+alpha=0.50 pos optimum m*=0.220 | Ubar 2.30000e-3 (0.00230) | offset +0.100e-3 on 19 points
+   |th'|>=0.16     : inf 2.51072e-3 at (th'=0.16, m=0.18) | margin +0.2107e-3 = +25.4 s.e.
+   |m|<=m*-0.03    : inf 2.32355e-3 at (th'=0.00, m=0.18) | margin +0.0235e-3 = +2.9 s.e.
+   |m|>=m*+0.03    : inf 2.38238e-3 at (th'=0.00, m=0.27) | margin +0.0824e-3 = +10.4 s.e.
+   |m|<=m*-0.06    : inf 2.45127e-3 at (th'=0.00, m=0.12) | margin +0.1513e-3 = +15.5 s.e.
+   |m|>=m*+0.06    : inf 2.51843e-3 at (th'=0.00, m=0.30) | margin +0.2184e-3 = +25.2 s.e.
+   |m|<=m*-0.09    : inf 2.45127e-3 at (th'=0.00, m=0.12) | margin +0.1513e-3 = +15.5 s.e.
+   |m|>=m*+0.09    : inf 2.97556e-3 at (th'=nan, m=nan) | margin +0.6756e-3 = +293.7 s.e.
+   |m|<=m*-0.12    : inf 2.52914e-3 at (th'=0.00, m=0.06) | margin +0.2291e-3 = +28.1 s.e.
+   |m|>=m*+0.12    : inf 2.97556e-3 at (th'=nan, m=nan) | margin +0.6756e-3 = +293.7 s.e.
+   => d* = 0.06
+alpha=0.75 pos optimum m*=0.239 | Ubar 2.20500e-3 (0.00320) | offset +0.104e-3 on 27 points
+   |th'|>=0.16     : inf 2.34908e-3 at (th'=0.16, m=0.21) | margin +0.1441e-3 = +14.5 s.e.
+   |m|<=m*-0.03    : inf 2.26484e-3 at (th'=0.00, m=0.18) | margin +0.0598e-3 = +7.0 s.e.
+   |m|>=m*+0.03    : inf 2.23416e-3 at (th'=0.00, m=0.27) | margin +0.0292e-3 = +3.3 s.e.
+   |m|<=m*-0.06    : inf 2.35900e-3 at (th'=0.00, m=0.12) | margin +0.1540e-3 = +15.6 s.e.
+   |m|>=m*+0.06    : inf 2.32042e-3 at (th'=0.00, m=0.30) | margin +0.1154e-3 = +12.3 s.e.
+   |m|<=m*-0.09    : inf 2.35900e-3 at (th'=0.00, m=0.12) | margin +0.1540e-3 = +15.6 s.e.
+   |m|>=m*+0.09    : inf 2.67701e-3 at (th'=nan, m=nan) | margin +0.4720e-3 = +147.5 s.e.
+   |m|<=m*-0.12    : inf 2.42337e-3 at (th'=0.08, m=0.06) | margin +0.2184e-3 = +27.1 s.e.
+   |m|>=m*+0.12    : inf 2.67701e-3 at (th'=nan, m=nan) | margin +0.4720e-3 = +147.5 s.e.
+   => d* = 0.03
+alpha=1.00 pos optimum m*=0.247 | Ubar 2.18400e-3 (0.00370) | offset +0.108e-3 on 34 points
+   |th'|>=0.16     : inf 2.28958e-3 at (th'=0.16, m=0.21) | margin +0.1056e-3 = +10.7 s.e.
+   |m|<=m*-0.03    : inf 2.20717e-3 at (th'=0.00, m=0.21) | margin +0.0232e-3 = +2.4 s.e.
+   |m|>=m*+0.03    : inf 2.26338e-3 at (th'=0.00, m=0.30) | margin +0.0794e-3 = +8.2 s.e.
+   |m|<=m*-0.06    : inf 2.24378e-3 at (th'=0.00, m=0.18) | margin +0.0598e-3 = +6.0 s.e.
+   |m|>=m*+0.06    : inf 2.58434e-3 at (th'=nan, m=nan) | margin +0.4003e-3 = +108.2 s.e.
+   |m|<=m*-0.09    : inf 2.32577e-3 at (th'=0.40, m=0.00) | margin +0.1418e-3 = +21.6 s.e.
+   |m|>=m*+0.09    : inf 2.58434e-3 at (th'=nan, m=nan) | margin +0.4003e-3 = +108.2 s.e.
+   |m|<=m*-0.12    : inf 2.32577e-3 at (th'=0.40, m=0.00) | margin +0.1418e-3 = +21.6 s.e.
+   |m|>=m*+0.12    : inf 4.57755e-3 at (th'=nan, m=nan) | margin +2.3935e-3 = +646.9 s.e.
+   => d* = 0.06
+alpha=1.25 pos optimum m*=0.250 | Ubar 2.17800e-3 (0.00150) | offset +0.104e-3 on 40 points
+   |th'|>=0.16     : inf 2.17840e-3 at (th'=0.48, m=0.00) | margin +0.0004e-3 = +0.1 s.e.
+   |m|<=m*-0.03    : inf 2.17840e-3 at (th'=0.48, m=0.00) | margin +0.0004e-3 = +0.1 s.e.
+   |m|>=m*+0.03    : inf 2.25879e-3 at (th'=0.00, m=0.30) | margin +0.0808e-3 = +8.2 s.e.
+   |m|<=m*-0.06    : inf 2.17840e-3 at (th'=0.48, m=0.00) | margin +0.0004e-3 = +0.1 s.e.
+   |m|>=m*+0.06    : inf 2.57166e-3 at (th'=nan, m=nan) | margin +0.3937e-3 = +262.4 s.e.
+   |m|<=m*-0.09    : inf 2.17840e-3 at (th'=0.48, m=0.00) | margin +0.0004e-3 = +0.1 s.e.
+   |m|>=m*+0.09    : inf 2.57166e-3 at (th'=nan, m=nan) | margin +0.3937e-3 = +262.4 s.e.
+   |m|<=m*-0.12    : inf 2.17840e-3 at (th'=0.48, m=0.00) | margin +0.0004e-3 = +0.1 s.e.
+   |m|>=m*+0.12    : inf 4.63090e-3 at (th'=nan, m=nan) | margin +2.4529e-3 = +1635.3 s.e.
+   => d* = none
+alpha=1.50 sem optimum th*=0.554 | Ubar 2.04000e-3 (0.00180) | offset +0.106e-3 on 41 points
+   |m|>=0.06       : inf 2.08791e-3 at (th'=0.52, m=0.06) | margin +0.0479e-3 = +9.3 s.e.
+   |th'|<=th*-0.03 : inf 2.04161e-3 at (th'=0.52, m=0.00) | margin +0.0016e-3 = +0.3 s.e.
+   |th'|>=th*+0.03 : inf 2.06194e-3 at (th'=0.60, m=0.00) | margin +0.0219e-3 = +6.3 s.e.
+   |th'|<=th*-0.06 : inf 2.06070e-3 at (th'=0.48, m=0.00) | margin +0.0207e-3 = +3.6 s.e.
+   |th'|>=th*+0.06 : inf 2.07858e-3 at (th'=0.62, m=0.00) | margin +0.0386e-3 = +11.9 s.e.
+   |th'|<=th*-0.09 : inf 2.07395e-3 at (th'=0.46, m=0.00) | margin +0.0339e-3 = +6.1 s.e.
+   |th'|>=th*+0.09 : inf 2.12999e-3 at (th'=0.66, m=0.00) | margin +0.0900e-3 = +32.0 s.e.
+   |th'|<=th*-0.12 : inf 2.09923e-3 at (th'=0.42, m=0.00) | margin +0.0592e-3 = +9.2 s.e.
+   |th'|>=th*+0.12 : inf 2.16518e-3 at (th'=0.68, m=0.00) | margin +0.1252e-3 = +48.7 s.e.
+   |th'|<=th*-0.15 : inf 2.11587e-3 at (th'=0.40, m=0.00) | margin +0.0759e-3 = +11.1 s.e.
+   |th'|>=th*+0.15 : inf 2.25309e-3 at (th'=0.72, m=0.00) | margin +0.2131e-3 = +92.2 s.e.
+   => d* = 0.06
+alpha=1.75 sem optimum th*=0.606 | Ubar 1.91200e-3 (0.00160) | offset +0.111e-3 on 42 points
+   |m|>=0.06       : inf 1.96817e-3 at (th'=0.56, m=0.06) | margin +0.0562e-3 = +12.2 s.e.
+   |th'|<=th*-0.03 : inf 1.91667e-3 at (th'=0.56, m=0.00) | margin +0.0047e-3 = +1.1 s.e.
+   |th'|>=th*+0.03 : inf 1.92582e-3 at (th'=0.64, m=0.00) | margin +0.0138e-3 = +4.6 s.e.
+   |th'|<=th*-0.06 : inf 1.92674e-3 at (th'=0.54, m=0.00) | margin +0.0147e-3 = +3.3 s.e.
+   |th'|>=th*+0.06 : inf 1.96076e-3 at (th'=0.68, m=0.00) | margin +0.0488e-3 = +19.4 s.e.
+   |th'|<=th*-0.09 : inf 1.95794e-3 at (th'=0.50, m=0.00) | margin +0.0459e-3 = +8.9 s.e.
+   |th'|>=th*+0.09 : inf 1.98721e-3 at (th'=0.70, m=0.00) | margin +0.0752e-3 = +32.0 s.e.
+   |th'|<=th*-0.12 : inf 1.97708e-3 at (th'=0.48, m=0.00) | margin +0.0651e-3 = +11.8 s.e.
+   |th'|>=th*+0.12 : inf 2.05802e-3 at (th'=0.74, m=0.00) | margin +0.1460e-3 = +72.4 s.e.
+   |th'|<=th*-0.15 : inf 2.02067e-3 at (th'=0.44, m=0.00) | margin +0.1087e-3 = +17.3 s.e.
+   |th'|>=th*+0.15 : inf 2.10295e-3 at (th'=0.76, m=0.00) | margin +0.1909e-3 = +98.7 s.e.
+   => d* = 0.06
+alpha=2.00 sem optimum th*=0.647 | Ubar 1.79800e-3 (0.00140) | offset +0.091e-3 on 28 points
+   |m|>=0.06       : inf 1.86099e-3 at (th'=0.60, m=0.06) | margin +0.0630e-3 = +15.3 s.e.
+   |th'|<=th*-0.03 : inf 1.80370e-3 at (th'=0.60, m=0.00) | margin +0.0057e-3 = +1.6 s.e.
+   |th'|>=th*+0.03 : inf 1.81108e-3 at (th'=0.68, m=0.00) | margin +0.0131e-3 = +5.3 s.e.
+   |th'|<=th*-0.06 : inf 1.81395e-3 at (th'=0.58, m=0.00) | margin +0.0159e-3 = +4.0 s.e.
+   |th'|>=th*+0.06 : inf 1.84661e-3 at (th'=0.72, m=0.00) | margin +0.0486e-3 = +22.9 s.e.
+   |th'|<=th*-0.09 : inf 1.84699e-3 at (th'=0.54, m=0.00) | margin +0.0490e-3 = +10.6 s.e.
+   |th'|>=th*+0.09 : inf 1.87325e-3 at (th'=0.74, m=0.00) | margin +0.0752e-3 = +37.7 s.e.
+   |th'|<=th*-0.12 : inf 1.86845e-3 at (th'=0.52, m=0.00) | margin +0.0705e-3 = +14.0 s.e.
+   |th'|>=th*+0.12 : inf 1.94523e-3 at (th'=0.78, m=0.00) | margin +0.1472e-3 = +85.4 s.e.
+   |th'|<=th*-0.15 : inf 1.91917e-3 at (th'=0.48, m=0.00) | margin +0.1212e-3 = +21.2 s.e.
+   |th'|>=th*+0.15 : inf 1.99117e-3 at (th'=0.80, m=0.00) | margin +0.1932e-3 = +120.3 s.e.
+   => d* = 0.06
+alpha=2.50 sem optimum th*=0.707 | Ubar 1.60600e-3 (0.00110) | offset +0.071e-3 on 24 points
+   |m|>=0.06       : inf 1.67698e-3 at (th'=0.68, m=0.06) | margin +0.0710e-3 = +22.8 s.e.
+   |th'|<=th*-0.03 : inf 1.61391e-3 at (th'=0.66, m=0.00) | margin +0.0079e-3 = +2.8 s.e.
+   |th'|>=th*+0.03 : inf 1.61834e-3 at (th'=0.74, m=0.00) | margin +0.0123e-3 = +6.6 s.e.
+   |th'|<=th*-0.06 : inf 1.62561e-3 at (th'=0.64, m=0.00) | margin +0.0196e-3 = +6.4 s.e.
+   |th'|>=th*+0.06 : inf 1.65515e-3 at (th'=0.78, m=0.00) | margin +0.0492e-3 = +32.2 s.e.
+   |th'|<=th*-0.09 : inf 1.66218e-3 at (th'=0.60, m=0.00) | margin +0.0562e-3 = +14.7 s.e.
+   |th'|>=th*+0.09 : inf 1.68312e-3 at (th'=0.80, m=0.00) | margin +0.0771e-3 = +56.3 s.e.
+   |th'|<=th*-0.12 : inf 1.68636e-3 at (th'=0.58, m=0.00) | margin +0.0804e-3 = +19.4 s.e.
+   |th'|>=th*+0.12 : inf 1.76028e-3 at (th'=0.84, m=0.00) | margin +0.1543e-3 = +123.4 s.e.
+   |th'|<=th*-0.15 : inf 1.74487e-3 at (th'=0.54, m=0.00) | margin +0.1389e-3 = +28.6 s.e.
+   |th'|>=th*+0.15 : inf 1.80844e-3 at (th'=0.86, m=0.00) | margin +0.2024e-3 = +163.3 s.e.
+   => d* = 0.06
+alpha=3.00 sem optimum th*=0.747 | Ubar 1.45200e-3 (0.00085) | offset +0.053e-3 on 19 points
+   |m|>=0.06       : inf 1.53244e-3 at (th'=0.72, m=0.06) | margin +0.0804e-3 = +30.5 s.e.
+   |th'|<=th*-0.03 : inf 1.46304e-3 at (th'=0.70, m=0.00) | margin +0.0110e-3 = +5.1 s.e.
+   |th'|>=th*+0.03 : inf 1.46427e-3 at (th'=0.78, m=0.00) | margin +0.0123e-3 = +8.8 s.e.
+   |th'|<=th*-0.06 : inf 1.47645e-3 at (th'=0.68, m=0.00) | margin +0.0245e-3 = +9.4 s.e.
+   |th'|>=th*+0.06 : inf 1.50208e-3 at (th'=0.82, m=0.00) | margin +0.0501e-3 = +43.8 s.e.
+   |th'|<=th*-0.09 : inf 1.51747e-3 at (th'=0.64, m=0.00) | margin +0.0655e-3 = +20.9 s.e.
+   |th'|>=th*+0.09 : inf 1.53173e-3 at (th'=0.84, m=0.00) | margin +0.0797e-3 = +76.4 s.e.
+   |th'|<=th*-0.12 : inf 1.54442e-3 at (th'=0.62, m=0.00) | margin +0.0924e-3 = +25.4 s.e.
+   |th'|>=th*+0.12 : inf 1.61198e-3 at (th'=0.88, m=0.00) | margin +0.1600e-3 = +155.9 s.e.
+   |th'|<=th*-0.15 : inf 1.60956e-3 at (th'=0.58, m=0.00) | margin +0.1576e-3 = +36.7 s.e.
+   |th'|>=th*+0.15 : inf 1.66419e-3 at (th'=0.90, m=0.00) | margin +0.2122e-3 = +204.8 s.e.
+   => d* = 0.03
+alpha=4.00 sem optimum th*=0.797 | Ubar 1.22900e-3 (0.00061) | offset +0.043e-3 on 15 points
+   |m|>=0.06       : inf 1.32436e-3 at (th'=0.76, m=0.06) | margin +0.0954e-3 = +43.3 s.e.
+   |th'|<=th*-0.03 : inf 1.23682e-3 at (th'=0.76, m=0.00) | margin +0.0078e-3 = +5.4 s.e.
+   |th'|>=th*+0.03 : inf 1.24794e-3 at (th'=0.84, m=0.00) | margin +0.0189e-3 = +21.8 s.e.
+   |th'|<=th*-0.06 : inf 1.26889e-3 at (th'=0.72, m=0.00) | margin +0.0399e-3 = +20.1 s.e.
+   |th'|>=th*+0.06 : inf 1.26846e-3 at (th'=0.86, m=0.00) | margin +0.0395e-3 = +46.4 s.e.
+   |th'|<=th*-0.09 : inf 1.29305e-3 at (th'=0.70, m=0.00) | margin +0.0641e-3 = +29.1 s.e.
+   |th'|>=th*+0.09 : inf 1.33421e-3 at (th'=0.90, m=0.00) | margin +0.1052e-3 = +122.6 s.e.
+   |th'|<=th*-0.12 : inf 1.35581e-3 at (th'=0.66, m=0.00) | margin +0.1268e-3 = +42.6 s.e.
+   |th'|>=th*+0.12 : inf 1.37883e-3 at (th'=0.92, m=0.00) | margin +0.1498e-3 = +167.7 s.e.
+   |th'|<=th*-0.15 : inf 1.39362e-3 at (th'=0.64, m=0.00) | margin +0.1646e-3 = +50.2 s.e.
+   |th'|>=th*+0.15 : inf 1.49160e-3 at (th'=0.96, m=0.00) | margin +0.2626e-3 = +247.7 s.e.
+   => d* = 0.03

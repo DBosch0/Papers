@@ -1,0 +1,35 @@
+npts_r1=24 npts_r2=8 seed=1
+
+== Hessians in the heights, r=1 (2 heights), 40 nodes/level, 24 points per set
+ Lam={-1,0.0,1}
+  magnetization slice W_h (h = c tau^2, c~U[-3,3], m~U[-.6,.6]): min eig -2.827e-02, max offdiag -3.144e-03, min row sum -4.383e-02; negative eigenvalue at 9/24 points
+    most negative: eig -2.827e-02 at q=[1.772 2.918], c=1.648, m=0.349
+  type slice g_nu: min eig 9.859e-03, max offdiag -8.972e-04, min row sum 8.174e-03
+ Lam={-1,0.5,1}
+  magnetization slice W_h (h = c tau^2, c~U[-3,3], m~U[-.6,.6]): min eig -6.658e-03, max offdiag -6.281e-04, min row sum -1.313e-02; negative eigenvalue at 2/24 points
+    most negative: eig -6.658e-03 at q=[2.048 2.41 ], c=2.07, m=0.527
+  type slice g_nu: min eig 7.096e-03, max offdiag -1.670e-03, min row sum 6.145e-03
+ Lam={-1,-0.9,1}
+  magnetization slice W_h (h = c tau^2, c~U[-3,3], m~U[-.6,.6]): min eig 1.695e-02, max offdiag -1.117e-02, min row sum 1.067e-02; negative eigenvalue at 0/24 points
+  type slice g_nu: min eig 8.993e-03, max offdiag -4.484e-03, min row sum 6.753e-03
+
+== Hessians in the heights, r=2 (3 heights), 26 nodes/level, 8 points per set
+ Lam={-1,0.0,1}
+  magnetization slice W_h (h = c tau^2, c~U[-3,3], m~U[-.6,.6]): min eig -1.438e-02, max offdiag -1.997e-03, min row sum -3.331e-02; negative eigenvalue at 6/8 points
+    most negative: eig -1.438e-02 at q=[0.775 1.562 2.798], c=1.353, m=-0.019
+  type slice g_nu: min eig 9.225e-03, max offdiag -8.363e-04, min row sum 6.978e-03
+ Lam={-1,0.5,1}
+  magnetization slice W_h (h = c tau^2, c~U[-3,3], m~U[-.6,.6]): min eig -3.133e-03, max offdiag -2.072e-03, min row sum -1.107e-02; negative eigenvalue at 1/8 points
+    most negative: eig -3.133e-03 at q=[0.57  2.477 2.805], c=1.932, m=0.331
+  type slice g_nu: min eig 1.507e-02, max offdiag -1.984e-03, min row sum 1.031e-02
+ Lam={-1,-0.9,1}
+  magnetization slice W_h (h = c tau^2, c~U[-3,3], m~U[-.6,.6]): min eig 1.802e-02, max offdiag -4.038e-03, min row sum 9.086e-03; negative eigenvalue at 0/8 points
+  type slice g_nu: min eig 1.414e-02, max offdiag -3.067e-03, min row sum 7.751e-03
+
+== One-height paths (replica symmetric), 160 Gauss-Hermite nodes
+ min over a in [-0.95,0.95] (13 values), types, q in {0.05,...,8} of d^2 g_nu/dq^2: 6.277e-05 at (a, nu, q) = (np.float64(0.317), array([0.002, 0.995, 0.003]), 0.05)
+ convexity of nu' -> U(q,nu') on the simplex: min directional 2nd derivative 7.779e-04 at (a, nu, dir, q) = (np.float64(0.9), array([0.162, 0.123, 0.714]), array([-0.019,  0.5  , -0.481]), 2)
+ row-sum split along the fixed-field curve (78 points):
+   curvature term DU.nu''(z): min 3.494e-03, max 3.020e+00 (positive = works against convexity)
+   curve term d^2/dz^2 U(nu(z)) (>= 0 by the 1D argument): min 5.429e-01
+   b'D^2U b = curve term - curvature term: min 4.898e-01

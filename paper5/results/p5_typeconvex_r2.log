@@ -1,0 +1,16 @@
+r=2 N=30 npairs=40 seed=2
+lem:twopoint check (20 random nu, q): max |g01 - [gpm(q/4) + (1/4+m/2) int q]| = 3.46e-12
+Ising psi(q; h=3), no slicing: min midpoint gap / |q1-q2|_1^2 = -1.058e-03
+{-1,0,1} psi(q; f=0), no slicing: min midpoint gap / |q1-q2|_1^2 = -7.765e-04
+{-1,1} fixed type: min over pairs of midpoint gap / |q1-q2|_1^2 = 4.462e-04
+   attained at nu=[0.9 0.1], q1=[0.275 2.111 2.392], q2=[1.683 3.72  3.758], gap=8.570e-03
+{0,1} fixed type: min over pairs of midpoint gap / |q1-q2|_1^2 = 1.069e-04
+   attained at nu=[0.9 0.1], q1=[0.163 2.166 2.447], q2=[1.416 3.629 3.665], gap=1.655e-03
+{-1,0,1} fixed type: min over pairs of midpoint gap / |q1-q2|_1^2 = 2.446e-04
+   attained at nu=[0.1 0.8 0.1], q1=[2.481 3.805 3.93 ], q2=[1.009 3.009 3.102], gap=2.347e-03
+{0,1/2,1} fixed type: min over pairs of midpoint gap / |q1-q2|_1^2 = 3.387e-05
+   attained at nu=[0.1 0.8 0.1], q1=[2.081 3.155 3.708], q2=[1.427 2.496 3.07 ], gap=1.288e-04
+{-1,0.2,1} fixed type: min over pairs of midpoint gap / |q1-q2|_1^2 = 2.435e-04
+   attained at nu=[0.05 0.05 0.9 ], q1=[1.012 1.629 2.494], q2=[2.559 3.047 3.954], gap=4.768e-03
+{-1,-0.9,1} fixed type: min over pairs of midpoint gap / |q1-q2|_1^2 = 3.890e-04
+   attained at nu=[0.05 0.05 0.9 ], q1=[0.668 1.559 1.83 ], q2=[3.141 3.671 3.974], gap=1.762e-02

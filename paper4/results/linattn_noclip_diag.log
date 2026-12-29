@@ -1,0 +1,7 @@
+# linattn_noclip_diag.py  T=3 alpha=3.0 eta=0.3 lam=0.1 sig=0.1 rho=0.5 Kc=inf  N=20000
+M=2  DMFT train loss t=0..M: 0.3026 0.1344 13.18   max|Q|=1.032
+M=3  DMFT train loss t=0..M: 0.2789 0.1255 0.09361 0.08344   max|Q|=0.9923
+M=4  DMFT train loss t=0..M: 0.3003 0.1315 0.1023 23.88 1.242e+20   max|Q|=2.535e+04
+M=5  DMFT train loss t=0..M: 0.2961 0.1275 0.09316 0.07357 0.06303 0.05483   max|Q|=1.004
+M=6  DMFT failed (non-finite covariance, eigh did not converge)
+M=8  DMFT failed (non-finite covariance, eigh did not converge)

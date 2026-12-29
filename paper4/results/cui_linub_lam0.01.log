@@ -1,0 +1,12 @@
+# cui_linub.py lam=0.01 sig=0.5 om=0.3 Nopt=6000 (seed 11) Neval=100000 (seed 12, 10 batches); GH 4x4 inside the optimisation, 12x12 for the reported value
+# U_lin = E g(c + delta + sZ, h*) + ridge: a rigorous upper bound on limsup min L_n for every parameter choice (prop:linub)
+alpha= 0.50 | U_lin 0.002377 (7.6e-06) | th'=0.002 m=0.230 c=1.72 s=0.0868 Qw=0.0150 D2=0.0137 kap_s=0.548 kap_Q=1.093 (s0=0.086 mu=0.0282) loss=0.001248 ridge=0.001129 | opt-sample 0.002351
+alpha= 0.75 | U_lin 0.002298 (7.8e-06) | th'=0.003 m=0.250 c=1.088 s=0.0972 Qw=0.0176 D2=0.0105 kap_s=0.901 kap_Q=1.681 (s0=0.096 mu=0.0335) loss=0.001409 ridge=0.000889 | opt-sample 0.002270
+alpha= 1.00 | U_lin 0.002287 (8.1e-06) | th'=0.002 m=0.260 c=0.8053 s=0.1046 Qw=0.0191 D2=0.0084 kap_s=1.301 kap_Q=2.266 (s0=0.103 mu=0.0389) loss=0.001566 ridge=0.000720 | opt-sample 0.002256
+alpha= 1.25 | U_lin 0.002271 (2.9e-06) | th'=0.504 m=0.001 c=1.231 s=0.1077 Qw=0.0165 D2=0.0062 kap_s=1.879 kap_Q=2.676 (s0=0.107 mu=0.0336) loss=0.000992 ridge=0.001279 | opt-sample 0.002264
+alpha= 1.50 | U_lin 0.002111 (2.3e-06) | th'=0.564 m=0.001 c=0.9197 s=0.0984 Qw=0.0137 D2=0.0042 kap_s=2.295 kap_Q=3.247 (s0=0.098 mu=0.0383) loss=0.000869 ridge=0.001242 | opt-sample 0.002106
+alpha= 1.75 | U_lin 0.001969 (1.8e-06) | th'=0.613 m=0.001 c=0.7247 s=0.0895 Qw=0.0112 D2=0.0029 kap_s=2.732 kap_Q=3.816 (s0=0.089 mu=0.0433) loss=0.000769 ridge=0.001200 | opt-sample 0.001966
+alpha= 2.00 | U_lin 0.001844 (1.4e-06) | th'=0.652 m=0.001 c=0.5959 s=0.0813 Qw=0.0091 D2=0.0021 kap_s=3.185 kap_Q=4.379 (s0=0.081 mu=0.0486) loss=0.000690 ridge=0.001154 | opt-sample 0.001841
+alpha= 2.50 | U_lin 0.001636 (8.6e-07) | th'=0.710 m=0.001 c=0.4362 s=0.0678 Qw=0.0061 D2=0.0011 kap_s=4.123 kap_Q=5.486 (s0=0.068 mu=0.0597) loss=0.000577 ridge=0.001058 | opt-sample 0.001634
+alpha= 3.00 | U_lin 0.001473 (5.3e-07) | th'=0.750 m=0.001 c=0.3555 s=0.0577 Qw=0.0043 D2=0.0007 kap_s=5.090 kap_Q=6.555 (s0=0.057 mu=0.0714) loss=0.000507 ridge=0.000966 | opt-sample 0.001472
+alpha= 4.00 | U_lin 0.001239 (2.1e-07) | th'=0.798 m=0.001 c=0.2458 s=0.0445 Qw=0.0024 D2=0.0003 kap_s=7.050 kap_Q=8.669 (s0=0.044 mu=0.095) loss=0.000431 ridge=0.000808 | opt-sample 0.001239

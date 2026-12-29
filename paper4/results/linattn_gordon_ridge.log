@@ -1,0 +1,12 @@
+# linattn_gordon_ridge.py  sig=0.3 lam=0.2; exact ridge, 20 seeds; dev in standard errors
+alpha= 0.5 d= 1000  Gordon formula 0.08661   ridge 0.08717 (0.00101)   dev/se +0.55
+alpha= 0.5 d= 2000  Gordon formula 0.08661   ridge 0.08831 (0.00102)   dev/se +1.66
+alpha= 0.5 d= 4000  Gordon formula 0.08661   ridge 0.08653 (0.00060)   dev/se -0.14
+alpha= 1.0 d= 1000  Gordon formula 0.08030   ridge 0.08037 (0.00097)   dev/se +0.08
+alpha= 1.0 d= 2000  Gordon formula 0.08030   ridge 0.07888 (0.00053)   dev/se -2.69
+alpha= 1.0 d= 4000  Gordon formula 0.08030   ridge 0.08050 (0.00043)   dev/se +0.48
+alpha= 2.0 d= 1000  Gordon formula 0.06842   ridge 0.06967 (0.00038)   dev/se +3.25
+alpha= 2.0 d= 2000  Gordon formula 0.06842   ridge 0.06832 (0.00027)   dev/se -0.38
+alpha= 2.0 d= 4000  Gordon formula 0.06842   ridge 0.06852 (0.00023)   dev/se +0.43
+alpha= 4.0 d= 1000  Gordon formula 0.05791   ridge 0.05705 (0.00030)   dev/se -2.81
+alpha= 4.0 d= 2000  Gordon formula 0.05791   ridge 0.05795 (0.00021)   dev/se +0.22

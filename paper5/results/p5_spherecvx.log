@@ -1,0 +1,34 @@
+D=2, r=0, 40 Gauss-Hermite nodes per axis, up to 30 points per set, seed 2
+  square (product of two Ising, sanity)                slice g_m: min eig  5.935e-02, negative at 0/30 | unsliced psi(.;y), |y|~2.5: min eig -1.606e-01
+  triangle (Z3 orbit, 3-state Potts)                   slice g_m: min eig  4.295e-02, negative at 0/30 | unsliced psi(.;y), |y|~2.5: min eig -1.219e-01
+  pentagon (Z5 orbit)                                  slice g_m: min eig  6.489e-02, negative at 0/30 | unsliced psi(.;y), |y|~2.5: min eig -5.211e-02
+  12-gon (approximates the circle U(1))                slice g_m: min eig  5.981e-02, negative at 0/30 | unsliced psi(.;y), |y|~2.5: min eig -1.677e-02
+  scalene triangle on the circle (no symmetry)         slice g_m: min eig  4.187e-02, negative at 0/30 | unsliced psi(.;y), |y|~2.5: min eig -2.164e-01
+  4 random points on the circle                        slice g_m: min eig  4.084e-02, negative at 0/30 | unsliced psi(.;y), |y|~2.5: min eig -1.475e-01
+  quadrilateral, not on a circle, all points extreme   slice g_m: min eig  2.182e-02, negative at 0/30 | unsliced psi(.;y), |y|~2.5: min eig -2.558e-01
+  triangle plus its centre (centre not extreme)        slice g_m: min eig -2.954e-02, negative at 9/30 | unsliced psi(.;y), |y|~2.5: min eig -1.932e-01
+  collinear {-1,0,1} (the scalar case)                 slice g_m: min eig -5.008e-02, negative at 17/30 | unsliced psi(.;y), |y|~2.5: min eig -2.306e-01
+D=2, r=1, 14 Gauss-Hermite nodes per axis, up to 16 points per set, seed 3
+  square (product of two Ising, sanity)                slice g_m: min eig  3.935e-02, negative at 0/13 | unsliced psi(.;y), |y|~2.5: min eig -2.361e-02
+  triangle (Z3 orbit, 3-state Potts)                   slice g_m: min eig  2.527e-02, negative at 0/14 | unsliced psi(.;y), |y|~2.5: min eig -5.029e-02
+  pentagon (Z5 orbit)                                  slice g_m: min eig  3.055e-02, negative at 0/13 | unsliced psi(.;y), |y|~2.5: min eig -1.751e-02
+  12-gon (approximates the circle U(1))                slice g_m: min eig  4.049e-02, negative at 0/13 | unsliced psi(.;y), |y|~2.5: min eig -5.862e-03
+  scalene triangle on the circle (no symmetry)         slice g_m: min eig  2.838e-02, negative at 0/13 | unsliced psi(.;y), |y|~2.5: min eig -6.375e-02
+  4 random points on the circle                        slice g_m: min eig  2.744e-02, negative at 0/11 | unsliced psi(.;y), |y|~2.5: min eig -1.038e-02
+  quadrilateral, not on a circle, all points extreme   slice g_m: min eig  1.437e-02, negative at 0/13 | unsliced psi(.;y), |y|~2.5: min eig -7.488e-02
+  triangle plus its centre (centre not extreme)        slice g_m: min eig -2.253e-03, negative at 1/11 | unsliced psi(.;y), |y|~2.5: min eig -9.654e-02
+  collinear {-1,0,1} (the scalar case)                 slice g_m: min eig -1.955e-02, negative at 9/11 | unsliced psi(.;y), |y|~2.5: min eig -1.186e-01
+D=3, r=0, 16 Gauss-Hermite nodes per axis, up to 20 points per set, seed 4
+  cube vertices (product of three Ising, sanity)       slice g_m: min eig  7.071e-02, negative at 0/20 | unsliced psi(.;y), |y|~2.5: min eig -7.711e-02
+  tetrahedron (A4 orbit, 4-state Potts)                slice g_m: min eig  3.591e-02, negative at 0/20 | unsliced psi(.;y), |y|~2.5: min eig -8.008e-02
+  octahedron (+-e_i)                                   slice g_m: min eig  7.070e-02, negative at 0/20 | unsliced psi(.;y), |y|~2.5: min eig -8.996e-02
+  icosahedron (A5 orbit)                               slice g_m: min eig  7.822e-02, negative at 0/20 | unsliced psi(.;y), |y|~2.5: min eig -7.929e-02
+  5 random points on the sphere                        slice g_m: min eig  5.286e-02, negative at 0/20 | unsliced psi(.;y), |y|~2.5: min eig -1.271e-01
+  tetrahedron plus its centre (centre not extreme)     slice g_m: min eig -9.475e-03, negative at 2/20 | unsliced psi(.;y), |y|~2.5: min eig -1.950e-01
+D=3, r=1, 7 Gauss-Hermite nodes per axis, up to 8 points per set, seed 6
+  cube vertices (product of three Ising, sanity)       slice g_m: min eig  5.278e-02, negative at 0/6 | unsliced psi(.;y), |y|~2.5: min eig -1.569e-02
+  tetrahedron (A4 orbit, 4-state Potts)                slice g_m: min eig  4.000e-02, negative at 0/6 | unsliced psi(.;y), |y|~2.5: min eig -5.048e-03
+  octahedron (+-e_i)                                   slice g_m: min eig  5.634e-02, negative at 0/6 | unsliced psi(.;y), |y|~2.5: min eig -2.538e-02
+  icosahedron (A5 orbit)                               slice g_m: min eig  4.220e-02, negative at 0/7 | unsliced psi(.;y), |y|~2.5: min eig  5.068e-03
+  5 random points on the sphere                        slice g_m: min eig  4.000e-02, negative at 0/8 | unsliced psi(.;y), |y|~2.5: min eig -2.276e-02
+  tetrahedron plus its centre (centre not extreme)     slice g_m: min eig  1.963e-03, negative at 0/6 | unsliced psi(.;y), |y|~2.5: min eig -7.428e-02

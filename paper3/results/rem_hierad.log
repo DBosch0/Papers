@@ -1,0 +1,17 @@
+# rem_hierad.py alpha=2.0
+(1) global saddle check: max over B0 grid of P(A0*, A1*-A0*, B0, kappa*)
+  gamma=0.3   sqrt(s_q)=0.641181  P at B0=0: 0.641181  max_B0 P = 0.832110 at B0 = 0.99
+  gamma=log2  sqrt(s_q)=0.482204  P at B0=0: 0.497079  max_B0 P = 0.709015 at B0 = 0.99
+  gamma=1     sqrt(s_q)=0.406472  P at B0=0: 0.582377  max_B0 P = 0.582377 at B0 = 0.00
+  gamma=1.5   sqrt(s_q)=0.339129  P at B0=0: 1.681056  max_B0 P = 1.681056 at B0 = 0.00
+(2) W(kappa) = inf_{A0,tau2} sup_{B0} P (B0 grid of 64 points, A0 grid step 0.01)
+  gamma=0.3  kappa=0.60000: W = 0.630625 at A0 = 0.45   sqrt(s_q) = 0.641181
+  gamma=0.3  kappa=0.91844: W = 0.681092 at A0 = 0.42   sqrt(s_q) = 0.641181
+  gamma=0.3  kappa=1.30000: W = 0.700967 at A0 = 0.40   sqrt(s_q) = 0.641181
+  gamma=1    kappa=1.50000: W = 0.471327 at A0 = 0.38   sqrt(s_q) = 0.406472
+  gamma=1    kappa=2.00000: W = 0.537355 at A0 = 0.35   sqrt(s_q) = 0.406472
+  gamma=1    kappa=2.55858: W = 0.582306 at A0 = 0.32   sqrt(s_q) = 0.406472
+  gamma=1    kappa=3.00000: W = 0.608208 at A0 = 0.30   sqrt(s_q) = 0.406472
+  gamma=1    kappa=4.00000: W = 0.646965 at A0 = 0.25   sqrt(s_q) = 0.406472
+  gamma=1.5  kappa=5.80267: W = 0.644983 at A0 = 0.20   sqrt(s_q) = 0.339129
+  gamma=1.5  kappa=7.00000: W = 0.667643 at A0 = 0.18   sqrt(s_q) = 0.339129

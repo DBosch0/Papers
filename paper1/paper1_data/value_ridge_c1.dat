@@ -1,0 +1,7 @@
+# ridge, c_reg=1. Source: results/ridge_frozen_path.log (guerra2.py); p=240 (10 seeds): results/ridge_frozen_p240.log
+# p=240 error: the log uses the sample s.d.; here multiplied by sqrt((N-1)/N) to match the other rows (population s.d.)
+p val err cstar
+40 0.11103 0.00510 0.10283
+80 0.11695 0.00537 0.10283
+160 0.10413 0.00495 0.10283
+240 0.10469 0.00312 0.10283

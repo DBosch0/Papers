@@ -1,0 +1,22 @@
+# cui_ampub.py lam=0.01 sig=0.5 om=0.3; pilot N=2e4 (seed 21), adaptive GAMP schedule, T<=20, beta in [2000, 3000, 4000], overlap offsets [-0.04, 0.0, 0.04] around the branch optimum (interpolated where not computed), GH 24x24 for the Gibbs mean;
+# eval: frozen schedule and T from the best pilot, N=1e5, 20 independent replicates (seeds 1000+r) of the whole recursion; U_amp = mean, s.e. = std/sqrt(R); plus one replicate with GH 40x40 (quadrature check)
+pilot alpha=1.25 pos x=0.290 beta= 3000 | best t=17 risk 2.16526e-3 | last 2.16536e-3
+pilot alpha=1.25 pos x=0.210 beta= 2000 | best t=11 risk 2.27066e-3 | last 2.27325e-3
+pilot alpha=1.25 sem x=0.485 beta= 2000 | best t= 8 risk 2.17907e-3 | last 2.17909e-3
+pilot alpha=1.25 pos x=0.290 beta= 2000 | best t=19 risk 2.16714e-3 | last 2.16714e-3
+pilot alpha=1.25 sem x=0.485 beta= 4000 | best t= 8 risk 2.17509e-3 | last 2.17511e-3
+pilot alpha=1.25 sem x=0.485 beta= 3000 | best t= 8 risk 2.17616e-3 | last 2.17618e-3
+pilot alpha=1.25 sem x=0.445 beta= 3000 | best t=11 risk 2.17741e-3 | last 2.17744e-3
+pilot alpha=1.25 sem x=0.445 beta= 4000 | best t=11 risk 2.17594e-3 | last 2.17598e-3
+pilot alpha=1.25 pos x=0.250 beta= 2000 | best t=19 risk 2.12628e-3 | last 2.12640e-3
+pilot alpha=1.25 sem x=0.525 beta= 2000 | best t= 7 risk 2.19401e-3 | last 2.19402e-3
+pilot alpha=1.25 sem x=0.445 beta= 2000 | best t= 8 risk 2.18122e-3 | last 2.18129e-3
+pilot alpha=1.25 sem x=0.525 beta= 4000 | best t= 8 risk 2.19069e-3 | last 2.19071e-3
+pilot alpha=1.25 pos x=0.210 beta= 4000 | best t=20 risk 2.32383e-3 | last 2.32383e-3
+pilot alpha=1.25 sem x=0.525 beta= 3000 | best t= 8 risk 2.19159e-3 | last 2.19161e-3
+pilot alpha=1.25 pos x=0.210 beta= 3000 | best t=11 risk 2.30714e-3 | last 2.31062e-3
+pilot alpha=1.25 pos x=0.250 beta= 3000 | best t=19 risk 2.12408e-3 | last 2.12512e-3
+pilot alpha=1.25 pos x=0.250 beta= 4000 | best t=16 risk 2.12868e-3 | last 2.13070e-3
+pilot alpha=1.25 pos x=0.290 beta= 4000 | best t=17 risk 2.16501e-3 | last 2.16525e-3
+alpha=1.25 pos | U_amp 0.002214 (2.4e-06) | x=0.250 beta=3000 T=19 Qw=0.0291 | GH40 rep0 0.002222 vs GH24 rep0 0.002221
+alpha=1.25 sem | U_amp 0.002178 (1.5e-06) | x=0.485 beta=4000 T=8 Qw=0.0228 | GH40 rep0 0.002179 vs GH24 rep0 0.002179

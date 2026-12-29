@@ -1,0 +1,18 @@
+(1)-(2) hypercube: Gordon, one-level lifted bound (rigorous), zero-temperature 1RSB (q0=0)
+ alpha     Gordon     lifted-1     kappa*         1RSB        mu* kappa/(2v)  sqrt(a)*lifted
+  1.00   0.202115  0.320163309   2.691539  0.320163309   4.203384   4.203384        0.320163
+  1.30   0.300209  0.385584506   2.030009  0.385584506   2.632380   2.632379        0.439634
+  2.00   0.435810  0.487830306   1.312424  0.487830306   1.345164   1.345164        0.689896
+  3.50   0.573513  0.603374447   0.788920  0.603374447   0.653757   0.653757        1.128810
+  4.00   0.601058  0.627579323   0.705676  0.627579323   0.562221   0.562221        1.255159
+(3) perceptron, margin 0, one-level lifted bound: sup_kappa lifted(kappa) (kappa grid up to 500)
+  alpha=0.85  sup=-2.448e-04  at kappa=500
+  alpha=0.95  sup=-7.310e-05  at kappa=500
+  alpha=1.00  sup=-1.414e-07  at kappa=500
+  alpha=1.10  sup=+8.770e-03  at kappa=4.95
+(4) perceptron, frozen shared-X functional with root: sup_B0 inf_(a,t) G
+  alpha=0.80  sup inf G=-4.413215e-02  B0*=0.53794
+  alpha=0.83  sup inf G=-4.024037e-03  B0*=0.56150
+  alpha=0.84  sup inf G=+8.990214e-03  B0*=0.56947
+  alpha=0.90  sup inf G=+8.419522e-02  B0*=0.61860
+  threshold alpha = 0.8330786, B0* = 0.56395   (Krauth-Mezard capacity 0.83308)

@@ -1,0 +1,6 @@
+# k=2 orbit model, three exactly tied wells: normalised gap (skew+sym)/n and skew/sqrt(n). Source: results/orbit_scaling.log (orbitscale.py) and results/orbit_paired.log
+n gap_b1 gap_b4 skew_b1 skew_b1_err skew_b4 skew_b4_err gap_b1_err gap_b4_err
+100 0.0544693367 0.0442695117 -0.305 0.030 -0.280 0.062 0.00615903 0.0111054
+400 0.0341933977 0.0404452633 -0.356 0.052 -0.388 0.107 0.00534282 0.0120581
+1600 0.0114279796 0.00658686679 -0.244 0.060 -0.149 0.102 0.00286374 0.00481954
+6400 0.00790961405 0.00689828459 -0.319 0.105 -0.279 0.131 0.00263692 0.00329127

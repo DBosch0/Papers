@@ -1,0 +1,20 @@
+# rem_cascade.py alpha=2.0 gamma=0.1
+beta=0.0:
+  first-moment value x_FM                   0.7853768725
+  cascade saddle sup_kappa inf_a psi         0.7853768725   at kappa*=0.48790 (one minimising a: 3.18951; the minimiser in a is not unique)
+  dual sup_mu inf_z [z + mu(Lambda - gamma)]  0.7853768806   (grid of 4000 points)
+  kappa* from -Lambda'(x_FM)/alpha           0.48790
+  closed forms: kappa*=(1-s)/sqrt(s)=0.48790, smallest minimising a=(e^(2 gamma)-1)/(alpha kappa*^2)=0.46505
+  Lambda convex on the grid                  True
+  condition (C): (1/2)log(1+alpha kappa*^2) = 0.19470 >= I(r*) = 0.10000  (r* = 0.61682): True
+  psi(kappa*, Q_L=1) = 0.7853768725
+  free tilt below Q_L: psi(kappa*, 0.3) = 0.789336 (exceeds the limit x_FM: not a bound)
+beta=0.5:
+  first-moment value x_FM                   0.8818145713
+  cascade saddle sup_kappa inf_a psi         0.8818145713   at kappa*=0.44118 (one minimising a: 2.81199; the minimiser in a is not unique)
+  dual sup_mu inf_z [z + mu(Lambda - gamma)]  0.8818145891   (grid of 4000 points)
+  kappa* from -Lambda'(x_FM)/alpha           0.44118
+  Lambda convex on the grid                  True
+  condition (C): (1/2)log(1+alpha kappa*^2) = 0.16439 >= I(r*) = 0.05914  (r* = 0.69433): True
+  psi(kappa*, Q_L=1) = 0.8818145713
+  free tilt below Q_L: psi(kappa*, 0.3) = 0.881861 (exceeds the limit x_FM: not a bound)

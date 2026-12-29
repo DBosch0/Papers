@@ -1,0 +1,9 @@
+grid alpha=2 gamma=0.9 tau=0.02 h=0.0005 ng=4000 J=12101 K=1926 E_K=0.24881784 x_K=0.498816 d_K=2.16e-03 bound=0.502506 (85s)
+# schedule: fixed from grid
+sim alpha=2 gamma=0.9 tau=0.02 p=2000 seed=7 K=1926 |Xm|/sqrt(n)=0.51771 |X sign(m)|/sqrt(n)=0.50238 q=1.01728 (10s)
+# schedule: fixed from grid
+sim alpha=2 gamma=0.9 tau=0.02 p=4000 seed=7 K=1926 |Xm|/sqrt(n)=0.52906 |X sign(m)|/sqrt(n)=0.49980 q=1.03207 (53s)
+# schedule: fixed from grid
+sim alpha=2 gamma=0.9 tau=0.02 p=8000 seed=7 K=1926 |Xm|/sqrt(n)=0.51192 |X sign(m)|/sqrt(n)=0.50201 q=1.01228 (192s)
+# schedule: fixed from grid
+sim alpha=2 gamma=0.9 tau=0.02 p=12000 seed=7 K=1926 |Xm|/sqrt(n)=0.50605 |X sign(m)|/sqrt(n)=0.50034 q=1.00705 (491s)

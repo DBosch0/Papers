@@ -1,0 +1,7 @@
+# cui_refine.py lam=0.01 alpha=1.25: e(0, m) with N = 10 x 100000 (seeds 100..109); Qw grid [0.022, 0.0251, 0.0285, 0.0325, 0.037, 0.0421, 0.048]; Lam grid of cui_regions.py + inf; s.e. over batches
+m=0.23 | e 2.18225e-3 (s.e. 0.00361e-3) | Qw*=0.0363
+m=0.24 | e 2.17584e-3 (s.e. 0.00364e-3) | Qw*=0.0338
+m=0.25 | e 2.17289e-3 (s.e. 0.00364e-3) | Qw*=0.0316
+m=0.26 | e 2.17427e-3 (s.e. 0.00365e-3) | Qw*=0.0297
+m=0.27 | e 2.18083e-3 (s.e. 0.00365e-3) | Qw*=0.0281
+grid min 2.17289e-3 at m=0.25 (s.e. 0.00364e-3) | quadratic refinement 2.17282e-3 at m=0.2518 (s.e. 0.00364e-3)

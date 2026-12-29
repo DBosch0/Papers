@@ -35,3 +35,7 @@ __pycache__/
 *_progress.log
 overnight_driver.log
 *.bib
+
+# Local script aliases and arXiv builders
+code
+make_arxiv.py

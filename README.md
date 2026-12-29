@@ -34,19 +34,3 @@ Many well-separated points can be nearly optimal. We study the upper bound propo
 
 [PDF](paper5/paper5.pdf) · [Scripts](paper5/python/) · [Results](paper5/results/) · [Lean claim map](https://github.com/DBosch0/Gaussian-Comparison-Formalization/blob/master/docs/paper5.md)
 
-## Reproduce a figure
-
-Use Python 3 with NumPy and SciPy. Some experiments also require JAX or a C compiler. Run scripts from the paper’s `python/` directory unless the script states otherwise. The `code` link supports the commands in the manuscripts. Keep the papers together because Paper V uses Paper III’s bounds and solver.
-
-For example, rebuild the two crossing panels from the saved Paper II logs.
-
-```sh
-cd paper2/python
-python3 crossing_table.py
-```
-
-Figure data live in each paper’s `paperN_data/` directory. To preview longer experiments from the repository root, run `bash rerun_papers1_5.sh --dry-run core`. Without `--dry-run`, the driver writes to a fresh directory under `build/`.
-
-## Local manuscript builds
-
-The public repository excludes TeX sources, bibliographies and generated TeX tables. With those files present locally, run `python3 make_arxiv.py` from a paper directory. The script uses pdfLaTeX and BibTeX. It writes a flat tar archive and a check PDF to `publish/` and saves compilation logs in `logs/`.

@@ -39,3 +39,5 @@ overnight_driver.log
 # Local script aliases and arXiv builders
 code
 make_arxiv.py
+
+/rerun_papers1_5.sh
